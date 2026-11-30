@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { ReactNode } from "react";
 import { ScrollReveal } from "@/components/sites/novasky/scroll-reveal";
 import { SiteInteractions } from "@/components/sites/novasky/site-interactions";
@@ -27,6 +28,8 @@ export default async function NovaskyLayout({ children, params }: Props) {
           </a>
           <div id="wrapper">
             <header id="header" className={page.header.className} dangerouslySetInnerHTML={{ __html: page.header.html }} />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/v5-font-face.min.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" /><link rel="stylesheet" href="/fa-icon-size.css" />
             {children}
             <footer id="footer" className={page.footer.className}>
               <div className="contents" dangerouslySetInnerHTML={{ __html: page.footer.html }} />
@@ -39,6 +42,7 @@ export default async function NovaskyLayout({ children, params }: Props) {
         </div>
         <ScrollReveal />
         <SiteInteractions email={contact.email} />
+        <Script src="/gsap-fx.js" strategy="afterInteractive" />
       </body>
     </html>
   );

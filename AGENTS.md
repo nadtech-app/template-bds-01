@@ -68,3 +68,8 @@ scripts/            # Asset download scripts
 ## Agent Workflow
 - Edit `.agents/skills/clone-website/` for cloning-workflow changes. It is the canonical skill used by Codex, Cursor, and OpenCode.
 - Keep `.claude/commands/clone-website.md` as a thin Claude Code bridge to the canonical skill; do not duplicate the workflow there.
+
+## JS + CSS Libraries: CDN only (bắt buộc)
+- jQuery và mọi thư viện JS/CSS có bản CDN (kể cả CSS của Swiper, AOS, Font Awesome, boxicons, Plyr, tocbot, select2…) (Swiper, GSAP, AOS, Bootstrap, Slick, Owl, Magnific Popup, elevatezoom, jQuery UI, …) PHẢI load từ CDN (cdnjs.cloudflare.com / cdn.jsdelivr.net / unpkg.com / code.jquery.com) với version cố định.
+- Tuyệt đối KHÔNG tải/lưu file thư viện vào `public/` hay repo. Chỉ lưu local các script riêng của site không có trên CDN.
+- Icon: bắt buộc dùng Font Awesome 6 từ CDN (`https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css`), dạng `<i class="fa-solid fa-…">`. Không dùng SVG inline, file icon hay icon font local; icon custom thì thay bằng icon FA gần giống nhất. Logo và hình minh hoạ không tính là icon.
