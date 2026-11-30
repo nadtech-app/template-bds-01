@@ -1,0 +1,3076 @@
+{
+ "site": {
+  "name": "NOVASKY",
+  "logo": "/sites/novasky/images/logo-novasky-bd5bb083ea.webp",
+  "menu": [
+   {
+    "label": "Giới thiệu",
+    "href": "/gioi-thieu/",
+    "children": []
+   },
+   {
+    "label": "Dự án",
+    "href": "/du-an/",
+    "children": [
+     {
+      "label": "Miền Bắc",
+      "href": "/danh-muc-du-an/du-an-mien-bac/"
+     },
+     {
+      "label": "Miền Trung",
+      "href": "/danh-muc-du-an/du-an-mien-trung/"
+     },
+     {
+      "label": "Miền Nam",
+      "href": "/danh-muc-du-an/du-an-mien-nam/"
+     }
+    ]
+   },
+   {
+    "label": "Tuyển dụng",
+    "href": "/tuyen-dung/",
+    "children": []
+   },
+   {
+    "label": "Tin tức",
+    "href": "/tin-tuc/",
+    "children": [
+     {
+      "label": "Tin tức nội bộ",
+      "href": "/tin-tuc-noi-bo/"
+     },
+     {
+      "label": "Tin tức thị trường",
+      "href": "/tin-tuc-thi-truong/"
+     },
+     {
+      "label": "Sự kiện",
+      "href": "/su-kien/"
+     }
+    ]
+   },
+   {
+    "label": "Liên hệ",
+    "href": "/lien-he/",
+    "children": []
+   },
+   {
+    "label": "",
+    "href": "#search-lightbox",
+    "children": []
+   }
+  ],
+  "footer": [
+   "Tìm NAD trên bản đồ",
+   "0859571638",
+   "nad.duyna@gmail.com",
+   "© Novasky"
+  ]
+ },
+ "pages": {
+  "/": {
+   "path": "/",
+   "title": "NOVASKY",
+   "lang": "vi",
+   "kind": "home",
+   "image": "/sites/novasky/images/image-10-61f8c34161.webp",
+   "description": "Trên hành trình phát triển, NOVASKY từng bước khẳng định vị thế bằng chất lượng dịch vụ, sự chuyên nghiệp và tinh thần trách nhiệm trong từng giao dịch.",
+   "sections": [
+    {
+     "title": "NOVASKY",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/NVS-web-banner-01a-321d0c26df.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hành trình kiến tạo niềm tin",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Trên hành trình phát triển, NOVASKY từng bước khẳng định vị thế bằng chất lượng dịch vụ, sự chuyên nghiệp và tinh thần trách nhiệm trong từng giao dịch. Từ những thương vụ đầu tiên đến các dự án quy mô hàng nghìn tỷ đồng, mỗi dấu ấn đều phản ánh tầm nhìn dài hạn, sự chuẩn mực và cam kết đồng hành bền vững cùng khách hàng và đối tác."
+     ],
+     "images": [],
+     "links": [
+      {
+       "label": "Về chúng tôi",
+       "href": "/gioi-thieu/"
+      },
+      {
+       "label": "Về chúng tôi",
+       "href": "/gioi-thieu/"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "“NOVASKY không chỉ đi tìm thành công cho riêng mình. Chúng tôi đi tìm giá trị cho cộng đồng, hạnh phúc cho khách hàng và niềm tự hào cho mỗi người Việt Nam.”",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "VINHOMES HẢI VÂN BAY",
+     "subtitle": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Vin-HaiVanBay-A-b0c60cbba1.webp",
+      "/sites/novasky/images/MIK-The-Magnolia-A-cb4e106345.webp",
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-7076d65a0b.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Kiến tạo giá trị sống, lan tỏa thịnh vượng và phát triển bền vững.",
+     "subtitle": "NOVASKY",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Layer_1-03aed952f9.webp",
+      "/sites/novasky/images/Rectangle-18662-fce2b58ee8.webp",
+      "/sites/novasky/images/image-13-95c5e32785.webp",
+      "/sites/novasky/images/Rectangle-18663-6aaa369e87.webp",
+      "/sites/novasky/images/image-15-3b5c45d508.webp",
+      "/sites/novasky/images/Rectangle-18664-348b0f5867.webp",
+      "/sites/novasky/images/image-17-06ecdb189a.webp",
+      "/sites/novasky/images/Rectangle-18665-8cda004310.webp",
+      "/sites/novasky/images/logo-novasky-bd5bb083ea.webp",
+      "/sites/novasky/images/Rectangle-18661-88fd17624b.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Với vai trò đối tác chiến lược của các chủ đầu tư hàng đầu, NOVASKY không ngừng kết nối những sản phẩm chất lượng, mang đến giá trị bền vững cho khách hàng và nhà đầu tư.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Frame-2144773440-1-dc685c4fe7.webp",
+      "/sites/novasky/images/Frame-2144773441-1-577278644d.webp",
+      "/sites/novasky/images/Logo-MIK-Group-1-removebg-preview-1-7f8e3d4b7f.webp",
+      "/sites/novasky/images/Logo-Cong-ty-CP-Tap-doan-Ecopark-1-1-46f9ae00ed.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tin tức & Sự kiện",
+     "subtitle": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/a1-2424a52bcf.webp",
+      "/sites/novasky/images/anh-3-6ef737d296.webp"
+     ],
+     "links": [
+      {
+       "label": "TẤT CẢ TIN",
+       "href": "/tin-tuc/"
+      },
+      {
+       "label": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+       "href": "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/"
+      },
+      {
+       "label": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+       "href": "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/"
+      },
+      {
+       "label": "TẤT CẢ TIN",
+       "href": "/tin-tuc/"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "Đi tìm giá trị cho cộng đồng, hạnh phúc cho khách hàng và niềm tự hào cho mỗi người Việt Nam.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [
+      {
+       "label": "HỒ SƠ NĂNG LỰC",
+       "href": "/sites/novasky/media/sample-pdf-6aba4ca587.pdf"
+      },
+      {
+       "label": "LIÊN HỆ CHÚNG TÔI",
+       "href": "/lien-he/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/chinh-sach-bao-mat/": {
+   "path": "/chinh-sach-bao-mat/",
+   "title": "Chính sách bảo mật",
+   "lang": "vi",
+   "kind": "policy",
+   "image": "",
+   "description": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis",
+   "sections": [
+    {
+     "title": "Chính sách bảo mật",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18647-7f766df6bf.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "The standard Lorem Ipsum passage, used since 1966",
+     "subtitle": "Section 1.10.32 of “de Finibus Bonorum et Malorum”, written by Cicero in 45 BC",
+     "cards": [],
+     "text": [
+      "“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.”",
+      "“Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?”",
+      "“But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?”",
+      "“At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.”"
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/danh-muc-du-an/du-an-mien-bac/": {
+   "path": "/danh-muc-du-an/du-an-mien-bac/",
+   "title": "Dự án miền Bắc Archives",
+   "lang": "vi",
+   "kind": "project-category",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "subtitle": "HANOI SEASONS GARDEN",
+     "cards": [
+      {
+       "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/",
+       "image": "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+       "text": "THE MAGNOLIA PRIVATE RESIDENCES Chủ đầu tư : MIK Group Tình trạng : Đang triển khai"
+      },
+      {
+       "title": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/",
+       "image": "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp",
+       "text": "HANOI SEASONS GARDEN Dự án kiến tạo bản sắc giao cảm đô thị giữ liên hoàn giá trị sống Chủ đầu tư : Masterise Home Tình trạng : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+      "/sites/novasky/images/image-35-cf7659c1af.webp",
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp",
+      "/sites/novasky/images/image-35-1-1858037c06.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Nam",
+       "href": "/danh-muc-du-an/du-an-mien-nam/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/danh-muc-du-an/du-an-mien-trung/"
+      },
+      {
+       "label": "miền Bắc",
+       "href": "/danh-muc-du-an/du-an-mien-bac/"
+      },
+      {
+       "label": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/"
+      },
+      {
+       "label": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/danh-muc-du-an/du-an-mien-nam/": {
+   "path": "/danh-muc-du-an/du-an-mien-nam/",
+   "title": "Dự án miền Nam Archives",
+   "lang": "vi",
+   "kind": "project-category",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "ONE CENTRAL, SAIGON",
+     "subtitle": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+     "cards": [
+      {
+       "title": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/",
+       "image": "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+       "text": "ONE CENTRAL, SAIGON Số 1 Phạm Ngũ Lão, Phường Sài Gòn, TP Hồ Chí Minh Chủ đầu tư : Masterise Home Tình trạng : Đang triển khai"
+      },
+      {
+       "title": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/",
+       "image": "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+       "text": "VINHOMES GREEN PARADISE – CẦN GIỜ Siêu đô thị ESG++ Xanh - Thông minh - Sinh Thái & Tái sinh Hàng Đầu Thế Giới Chủ đầu tư : Vinhomes Tình trạng : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+      "/sites/novasky/images/image-35-1-1858037c06.webp",
+      "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+      "/sites/novasky/images/image-35-2-059f316ca7.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Nam",
+       "href": "/danh-muc-du-an/du-an-mien-nam/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/danh-muc-du-an/du-an-mien-trung/"
+      },
+      {
+       "label": "miền Bắc",
+       "href": "/danh-muc-du-an/du-an-mien-bac/"
+      },
+      {
+       "label": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/"
+      },
+      {
+       "label": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/danh-muc-du-an/du-an-mien-trung/": {
+   "path": "/danh-muc-du-an/du-an-mien-trung/",
+   "title": "Dự án miền Trung Archives",
+   "lang": "vi",
+   "kind": "project-category",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "VINHOMES HẢI VÂN BAY",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Vin-HaiVanBay-A-b0c60cbba1.webp"
+     ],
+     "links": [
+      {
+       "label": "XEM CHI TIẾT",
+       "href": "/du-an/vinhomes-hai-van-bay/"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "VINHOMES HẢI VÂN BAY",
+     "subtitle": "",
+     "cards": [
+      {
+       "title": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/",
+       "image": "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+       "text": "VINHOMES HẢI VÂN BAY Làng Vân, phường Hòa Hiệp Bắc, quận Liên Chiểu, thành phố Đà Nẵng Chủ đầu tư : Vinhomes Tình trạng : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+      "/sites/novasky/images/image-35-2-059f316ca7.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Nam",
+       "href": "/danh-muc-du-an/du-an-mien-nam/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/danh-muc-du-an/du-an-mien-trung/"
+      },
+      {
+       "label": "miền Bắc",
+       "href": "/danh-muc-du-an/du-an-mien-bac/"
+      },
+      {
+       "label": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/dieu-khoan-dieu-kien/": {
+   "path": "/dieu-khoan-dieu-kien/",
+   "title": "Điều khoản & Điều kiện",
+   "lang": "vi",
+   "kind": "policy",
+   "image": "",
+   "description": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis",
+   "sections": [
+    {
+     "title": "Điều khoản & Điều kiện",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18647-7f766df6bf.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "The standard Lorem Ipsum passage, used since 1966",
+     "subtitle": "Section 1.10.32 of “de Finibus Bonorum et Malorum”, written by Cicero in 45 BC",
+     "cards": [],
+     "text": [
+      "“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.”",
+      "“Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?”",
+      "“But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?”",
+      "“At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.”"
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/du-an/": {
+   "path": "/du-an/",
+   "title": "Dự án",
+   "lang": "vi",
+   "kind": "project-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "HANOI SEASONS GARDEN",
+     "subtitle": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-7076d65a0b.webp",
+      "/sites/novasky/images/MIK-The-Magnolia-A-cb4e106345.webp"
+     ],
+     "links": [
+      {
+       "label": "XEM CHI TIẾT",
+       "href": "/du-an/hanoi-seasons-garden/"
+      },
+      {
+       "label": "XEM CHI TIẾT",
+       "href": "/du-an/the-magnolia-private-residences/"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "subtitle": "ONE CENTRAL, SAIGON",
+     "cards": [
+      {
+       "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/",
+       "image": "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+       "text": "THE MAGNOLIA PRIVATE RESIDENCES Chủ đầu tư : MIK Group Tình trạng : Đang triển khai"
+      },
+      {
+       "title": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/",
+       "image": "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+       "text": "ONE CENTRAL, SAIGON Số 1 Phạm Ngũ Lão, Phường Sài Gòn, TP Hồ Chí Minh Chủ đầu tư : Masterise Home Tình trạng : Đang triển khai"
+      },
+      {
+       "title": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/",
+       "image": "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+       "text": "VINHOMES GREEN PARADISE – CẦN GIỜ Siêu đô thị ESG++ Xanh - Thông minh - Sinh Thái & Tái sinh Hàng Đầu Thế Giới Chủ đầu tư : Vinhomes Tình trạng : Đang triển khai"
+      },
+      {
+       "title": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/",
+       "image": "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+       "text": "VINHOMES HẢI VÂN BAY Làng Vân, phường Hòa Hiệp Bắc, quận Liên Chiểu, thành phố Đà Nẵng Chủ đầu tư : Vinhomes Tình trạng : Đang triển khai"
+      },
+      {
+       "title": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/",
+       "image": "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp",
+       "text": "HANOI SEASONS GARDEN Dự án kiến tạo bản sắc giao cảm đô thị giữ liên hoàn giá trị sống Chủ đầu tư : Masterise Home Tình trạng : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+      "/sites/novasky/images/image-35-cf7659c1af.webp",
+      "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+      "/sites/novasky/images/image-35-1-1858037c06.webp",
+      "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+      "/sites/novasky/images/image-35-2-059f316ca7.webp",
+      "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Trung",
+       "href": "/danh-muc-du-an/du-an-mien-trung/"
+      },
+      {
+       "label": "miền Bắc",
+       "href": "/danh-muc-du-an/du-an-mien-bac/"
+      },
+      {
+       "label": "miền Nam",
+       "href": "/danh-muc-du-an/du-an-mien-nam/"
+      },
+      {
+       "label": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/"
+      },
+      {
+       "label": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/"
+      },
+      {
+       "label": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/"
+      },
+      {
+       "label": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/"
+      },
+      {
+       "label": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/du-an/hanoi-seasons-garden/": {
+   "path": "/du-an/hanoi-seasons-garden/",
+   "title": "HANOI SEASONS GARDEN",
+   "lang": "vi",
+   "kind": "project",
+   "image": "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-7076d65a0b.webp",
+   "description": "Dự án kiến tạo bản sắc giao cảm đô thị giữ liên hoàn giá trị sống",
+   "sections": [
+    {
+     "title": "HANOI SEASONS GARDEN",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-B-282a883ecd.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tổng quan dự án",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Sống giao cảm – Khắc giá trị",
+      "Giữa lòng Hà Nội – một khu vườn thời gian nơi giao cảm bản sắc đô thị được vun trồng qua từng kết nối, từng ánh nhìn, từng bước chân chậm lại, khắc nên những dấu ấn bền lâu của cuộc sống giá trị trước ngưỡng cửa thời đại mới.",
+      "Masterise Homes® trực thuộc Tập đoàn Masterise",
+      "Hanoi Seasons Garden",
+      "233 – 233B – 235 đường Nguyễn Trãi, Phường Khương Đình, Thành phố Hà Nội",
+      "82.820 m²",
+      "10 toà / 35 – 46 tầng / 3 tầng hầm",
+      "Studio, 1BR, 1BR+, 1BR+1MR, 2BR, 2BR+1MR, 3BR, 3BR+1MR, 4BR, Duplex, Penthouse, Penthouse Duplex"
+     ],
+     "images": [
+      "/sites/novasky/images/toanha2105_48b154ad2a-657afd1e7c.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Vị trí độc bản - Tâm điểm kết nối",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "TRỌN NHỊP KẾT NỐI",
+      "Tọa lạc tại tâm điểm kết nối đa tầng giữa lòng Hà Nội, Hanoi Seasons Garden không chỉ nắm trọn trục kinh tế Tây – Nam thành phố đang vươn mình mạnh mẽ, mà còn sở hữu lợi thế hiếm có khi kề cận tuyến Metro huyết mạch, để những quãng đường như ngắn lại và ta có thêm thời gian thảnh thơi trò chuyện, ngắm nhìn vẻ đẹp thành phố trong từng khoảnh khắc chuyển mình."
+     ],
+     "images": [
+      "/sites/novasky/images/vi-tri-3b6a803b75.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Trọn nhịp kết nối giữa lòng Hà Nội",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Anh-phoi-canh-tong-the-du-an-1-869cade643.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Giữa lòng Thủ đô, Hanoi Seasons Garden hiện diện tựa một dấu ấn kiến trúc mới - nơi vùng đất lưu giữ ký ức chuyển mình thành một “khu vườn thời gian”.",
+     "subtitle": "Biểu tượng cánh cổng thác nước",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/jpeg_optimizer_PC_12_tien_ich_cong_vien_bo_nguoi_57c82fa89-7e306f6db3.webp",
+      "/sites/novasky/images/jpeg_optimizer_PC_15_tien_ich_mai_vom_301900cbb5-16df87c505.webp",
+      "/sites/novasky/images/jpeg_optimizer_Basement_Pool_2_43343f148f-1ba7a9b779.webp",
+      "/sites/novasky/images/jpeg_optimizer_1_Pool1_c3da243e10-562de91d2d.webp",
+      "/sites/novasky/images/view_1_2_aa5f959620-db34a0be44.webp",
+      "/sites/novasky/images/Rectangle_34624525_6c46a1d8b4-6739ab9305.webp",
+      "/sites/novasky/images/PC_17_2_28f0290f45-75ddf93091.webp",
+      "/sites/novasky/images/pc16_tien_ich_mai_vomv2_2_b81cee7fa3-067ec7feea.webp",
+      "/sites/novasky/images/sanh_don_tiep_5876959b72-511c5bfe32.webp",
+      "/sites/novasky/images/jpeg_optimizer_Lift_LOBBY_1_9b51c2b2f2-2911bc2486.webp",
+      "/sites/novasky/images/jpeg_optimizer_PC_Kid_86bfedb474-7feccd654e.webp",
+      "/sites/novasky/images/jpeg_optimizer_HHA_Business_25ebcbc1e5-55662fd695.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Mặt bằng tổng thể",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/z7790679779559_6cc7ad01e9d1ba4fd9d570b1f241ae80-54aa9d1c4a.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thư viện hình ảnh",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Anh-phoi-canh-tong-the-du-an--scaled-a4325944a7.webp",
+      "/sites/novasky/images/banner-10-2797d23698.webp",
+      "/sites/novasky/images/Anh-tieu-canh-thac-suoi-scaled-d2ffd05236.webp"
+     ],
+     "links": [
+      {
+       "label": "+5",
+       "href": "/sites/novasky/images/Anh-tieu-canh-thac-suoi-scaled-d2ffd05236.webp"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "Video dự án",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Anh-phoi-canh-tong-the-du-an--scaled-a4325944a7.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Chính sách bán hàng",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/0960ee82-ecb3-4038-8495-fc0a33e0e214-1-d1c4b6f496.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Dự án khác",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Bạn đang quan tâm dự án Hanoi Seasons Garden",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/toanha2105_48b154ad2a-735x400-1-104c8d4b1f.webp"
+     ],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/du-an/one-central-saigon/": {
+   "path": "/du-an/one-central-saigon/",
+   "title": "ONE CENTRAL, SAIGON - SỐNG THƯỢNG LƯU TẠI LÕI TRUNG TÂM QUẬN 1",
+   "lang": "vi",
+   "kind": "project",
+   "image": "/sites/novasky/images/Mas-One-central-saigon-A-5733fece14.webp",
+   "description": "Số 1 Phạm Ngũ Lão, Phường Sài Gòn, TP Hồ Chí Minh",
+   "sections": [
+    {
+     "title": "ONE CENTRAL, SAIGON - SỐNG THƯỢNG LƯU TẠI LÕI TRUNG TÂM QUẬN 1",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Mas-One-central-saigon-B-5701717404.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tổng quan dự án",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "One Central, Saigon tọa lạc trên khu đất 8.600m2 ngay trái tim Quận 1 đối diện chợ Bến Thành, thủ phủ kinh tế, tài chính, chính trị của TPHCM. Sở hữu vị trí kim cương độc nhất, gồm 4 mặt tiền vô giá là đường Phạm Ngũ Lão – Calmette – Lê Thị Hồng Gấm – Phó Đức Chính, dự án được thừa hưởng toàn bộ hệ thống tiện ích hiện hữu, sầm uất với vị thế đẳng cấp số một tại trung tâm thành phố Hồ Chí Minh.",
+      "Masterise Homes® trực thuộc Tập đoàn Masterise",
+      "One Central, Saigon",
+      "Số 1 Phạm Ngũ Lão, Phường Sài Gòn, TP Hồ Chí Minh",
+      "8.600 m²",
+      "10 toà / 35 – 46 tầng / 3 tầng hầm",
+      "Tòa Đông cao 47 tầng",
+      "Tòa Tây cao 56 tầng"
+     ],
+     "images": [
+      "/sites/novasky/images/214-can-ho-one-central-saigon-du-dieu-kien-mo-ban-danh-dau-93b4019851.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tọa độ gốc của một đô thị đang vươn tầm",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "One Central, Saigon tọa lạc trên khu đất 8.600m2 ngay trái tim Quận 1 đối diện chợ Bến Thành, thủ phủ kinh tế, tài chính, chính trị của TPHCM.",
+      "Bến Thành là địa danh đặc biệt, nơi lịch sử, thương mại và nhịp sống phương Nam giao nhau qua hơn một thế kỷ, vì vậy, One Central Saigon không chỉ là một tổ hợp bất động sản hàng hiệu. Dự án được đặt vào vị trí đắt giá của một biểu tượng đô thị, nơi TP.HCM hiện đại kể câu chuyện của mình với thế giới bằng ngôn ngữ của di sản, sự khan hiếm và chuẩn mực sống quốc tế.",
+      "Trực diện Metro, mở lối giá trị",
+      "One Central Saigon – Giao điểm tinh hoa thế giới cùng bản sắc Việt Nam. Tại những đô thị hàng đầu thế giới, metro luôn là động lực định hình các trung tâm kinh tế, tài chính và thương mại mới.",
+      "One Central Saigon tọa lạc trực diện ga trung tâm Bến Thành – điểm kết nối Metro số 1 và Metro số 2, mở ra khả năng di chuyển liền mạch đến các khu vực trọng yếu của TP.HCM.",
+      "Sở hữu lợi thế hạ tầng hiếm có ngay tại khu tứ giác Bến Thành, dự án từng bước khẳng định vị thế của một biểu tượng quốc tế giữa tọa độ gốc của thành phố."
+     ],
+     "images": [
+      "/sites/novasky/images/214-can-ho-one-central-saigon-du-dieu-kien-mo-ban-danh-dau-a5b0983fc2.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "The Ritz-Carlton One Central, Saigon - Chuẩn mực Bất động sản hàng hiệu",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/214-can-ho-one-central-saigon-du-dieu-kien-mo-ban-danh-dau-142ba18319.webp",
+      "/sites/novasky/images/chuan-muc-the-ritz-carlton-tai-one-central-saigon-1-996bf82d38.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Mặt bằng tổng thể",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/FB_IMG_1778694353040-728932ab39.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thư viện hình ảnh",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Thiet-ke-One-central-saigon-ben-thanh-1400x788-1-7806ee1593.webp",
+      "/sites/novasky/images/214-can-ho-one-central-saigon-du-dieu-kien-mo-ban-danh-dau-a5b0983fc2.webp",
+      "/sites/novasky/images/214-can-ho-one-central-saigon-du-dieu-kien-mo-ban-danh-dau-793263245b.webp"
+     ],
+     "links": [
+      {
+       "label": "+6",
+       "href": "/sites/novasky/images/214-can-ho-one-central-saigon-du-dieu-kien-mo-ban-danh-dau-793263245b.webp"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "Dự án khác",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Bạn đang quan tâm dự án One Central, Saigon",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/FB_IMG_1778694229448-976cb88909.webp"
+     ],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/du-an/the-magnolia-private-residences/": {
+   "path": "/du-an/the-magnolia-private-residences/",
+   "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+   "lang": "vi",
+   "kind": "project",
+   "image": "/sites/novasky/images/MIK-The-Magnolia-A-cb4e106345.webp",
+   "description": "",
+   "sections": [
+    {
+     "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/the-magnolia-private-residences-long-bien-1-d183c26c10.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-3-1536x768-1-2b9cd803fe.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "VỊ TRÍ DỰ ÁN THE MAGNOLIA LONG BIÊN",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Dự án The Magnolia tọa lạc tại mặt đường Nguyễn Gia Bồng, phường Ngọc Thụy, quận Long Biên, Hà Nội, nay là phường Bồ Đề, Hà Nội. Dự án nằm ngay “vị trí vàng” vô cùng đắc địa tại trung tâm của quận Long Biên, đối diện công viên hồ điều hòa. Đây được coi là con đường giao thông huyết mạch nối khu vực Long Biên đến thẳng các quận trung tâm thủ đô như quận Hoàn Kiếm, Hai Bà Trưng",
+      "Dự án The Magnolia sở hữu vị trí đắc địa nơi cửa ngõ Đông Bắc Hà Nội, trung tâm quận Long Biên, hội tụ các tiêu chí phong thủy: “Nhất cận thị – Nhị cận giang – Tam cận lộ”, hưởng lợi từ toàn bộ hệ thống cảnh quan, hạ tầng đồng bộ bậc nhất thành phố.",
+      "The Magnolia Private Residences nằm tại vị trí chiến lược ven sông Hồng và sông Đuống, ngay trung tâm tầm nhìn “Thành phố ven sông 100 năm” của Hà Nội. Đây là nơi lịch sử giao hòa với hiện đại, sở hữu tầm nhìn panorama sông nước rộng lớn và kết nối hạ tầng hoàn hảo.",
+      "Tọa lạc tại vị trí chiến lược của Hà Nội, The Magnolia Nguyễn Gia Bồng dễ dàng kết nối tới các khu vực trọng điểm và các tiện ích thượng lưu hoàn chỉnh.",
+      "Không chỉ sở hữu vị trí lợi thế, The Magnolia Nguyễn Gia Bồng còn được chú trọng đầu tư hệ thống tiện ích nội khu đẳng cấp, đáp ứng nhu cầu sống hiện đại của cộng đồng cư dân năng động."
+     ],
+     "images": [
+      "/sites/novasky/images/vi-tri-the-magnolia-private-residences-1536x1292-1-87e2a6f944.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tiện ích The Magnolia Long Biên",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-1-1536x7-1554ce46a0.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-2-1536x7-e4dc9b4e90.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-4-1536x7-6ca96d2715.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-5-1536x7-282e9ea93c.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-6-1536x7-941772beda.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-7-1536x7-b4364a0a3d.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-8-1536x7-448568c06f.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-9-1536x7-d30da41e95.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-10-1536x-ef33fc6e71.webp",
+      "/sites/novasky/images/the-magnolia-private-residence-long-bien-tien-ich-11-1536x-f370c7ba14.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/1--Anh-topdown-The-Magnolia-ten-duong-555a19ecb4.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/3--Anh-tong-the-2-The-Magnolia-1-9721f63f4a.webp",
+      "/sites/novasky/images/4--Anh-tong-the-3-The-Magnolia-1-scaled-c33167c969.webp",
+      "/sites/novasky/images/2--Anh-tong-the-1-The-Magnolia-1-87b9011454.webp"
+     ],
+     "links": [
+      {
+       "label": "+6",
+       "href": "/sites/novasky/images/2--Anh-tong-the-1-The-Magnolia-1-87b9011454.webp"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/CSBH-01-01-1-scaled-8f5ff9de55.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Liên Hệ",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/du-an/vinhomes-green-paradise/": {
+   "path": "/du-an/vinhomes-green-paradise/",
+   "title": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+   "lang": "vi",
+   "kind": "project",
+   "image": "/sites/novasky/images/Thumbnail-Vin-Can-Gio-887c548c03.webp",
+   "description": "Vị trí Vinhomes Green Paradise nằm tại địa phận xã Cần Giờ, TP. Hồ Chí Minh (sắp tới sẽ là siêu phường Cần Giờ, TP.HCM)",
+   "sections": [
+    {
+     "title": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Hero-Vin-Can-Gio-f2261d6fee.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tổng quan dự án",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Vinhomes Green Paradise sở hữu quy mô khoảng 2.870ha tại Cần Giờ, tương đương gần 29 triệu m2 quỹ đất ven biển trong địa giới TP.HCM. Quy mô này đủ nền tảng để hình thành một đô thị hút cư dân, phát triển dịch vụ, giáo dục, thương mại và du lịch trong cùng một hệ sinh thái.",
+      "Vinhomes",
+      "2.870 ha",
+      "Khoảng 23%",
+      "4 Khu",
+      "Quý 2/2025",
+      "Đang xây dựng"
+     ],
+     "images": [
+      "/sites/novasky/images/Phoi-canh-tong-the-2-830b49e52f.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Vị trí độc bản - Tâm điểm kết nối",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Vị trí chiến lược",
+      "Vị trí Vinhomes Green Paradise nằm tại địa phận xã Cần Giờ, TP. Hồ Chí Minh (sắp tới sẽ là siêu phường Cần Giờ, TP.HCM). Vị trí của dự án mang lại ý nghĩa chiến lược đặc biệt bởi đây là cửa ngõ duy nhất giáp biển của TP.HCM, đồng thời là khu vực được quy hoạch trở thành trung tâm du lịch biển và kinh tế trọng điểm phía Nam.",
+      "Kết nối hạ tầng giao thông – Nền tảng gia tăng giá trị tương lai",
+      "Hiện tại từ trung tâm TP. HCM đến dự án, cư dân và du khách có thể di chuyển đến đây bằng cả đường bộ lẫn đường thủy như sau:",
+      "Đặc biệt quan trọng trong tương lai, khi các dự án trọng điểm kết nối như: cầu Cần Giờ, Tuyến Metro Bến Thành – Cần Giờ, cao tốc Bến Lức – Long Thành… đến dự án hoàn thành sẽ rút ngắn đáng kể thời gian di chuyến, thúc đẩy lượng khách du lịch và mang đến tiềm năng phát triển mạnh mẽ cho toàn khu vực."
+     ],
+     "images": [
+      "/sites/novasky/images/Rectangle-18688-e50fb5014c.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Liên kết vùng đắt giá – Tiện ích ngoại khu chỉ trong tầm tay",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Phoi-canh-tong-the-2-1-1-6a263b6ec7.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "All-in-one Resort City – Siêu quần thể đẳng cấp quốc tế",
+     "subtitle": "Nhà hát Sóng Xanh Blue Waves Theatre",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/nha-hat-song-xanh-c9914a5779.webp",
+      "/sites/novasky/images/vhjnlMD5e9529G0GtHY5WSTtXvov8SqzhDPopjXlGCaZf8llrhvq1i9wvm-5a4d4e607f.webp",
+      "/sites/novasky/images/vhcSiMztnDMUHrQoxazYS1_8g7SwTZWoIh633RUdjvpMUtucXUTGHChk-y-e800f2bef4.webp",
+      "/sites/novasky/images/vhWhw6GnOLVvxVJqwrY734lEmCyqcmbrt_x97l1kI-6gz4OWtGe8__7VC1-4f1cb63bae.webp",
+      "/sites/novasky/images/vhskSWJcRE94EGM0McYOBaalvevIcYix6dn5n0d2X9Et5NCtvfK8IEYj1O-fb2f281881.webp",
+      "/sites/novasky/images/vhlxmhcPvgyLK4Q8F2bw3nRjbUbnCpqclQwONWIoLi5dhJLA7xPYY3A_LP-a98e194967.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Mặt bằng tổng thể",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/image-29-1-scaled-949bd0cc67.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thư viện hình ảnh",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/01-77f132478d.webp",
+      "/sites/novasky/images/PC06_TT-Khu-A-02-462189c974.webp",
+      "/sites/novasky/images/PC07_Tong-the-tam-trung-01-9afeecca11.webp"
+     ],
+     "links": [
+      {
+       "label": "+10",
+       "href": "/sites/novasky/images/PC07_Tong-the-tam-trung-01-9afeecca11.webp"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "Video dự án",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/image-1-1-3423f22f48.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Chính sách bán hàng",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/1785592124485_4764762707501493896_g4362864394710860571_7d6-945cd66662.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Dự án khác",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Bạn đang quan tâm dự án  Vinhomes Green Paradise Cần giờ",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18694-6823e7949e.webp"
+     ],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/du-an/vinhomes-hai-van-bay/": {
+   "path": "/du-an/vinhomes-hai-van-bay/",
+   "title": "Vinhomes Hải Vân Bay",
+   "lang": "vi",
+   "kind": "project",
+   "image": "/sites/novasky/images/Vin-HaiVanBay-A-b0c60cbba1.webp",
+   "description": "Vinhomes Hải Vân Bay Làng Vân Không chỉ là nơi an cư, mà là biểu tượng sống toàn cầu Vinhomes Hải Vân Bay là siêu đô thị nghỉ dưỡng ven biển mới của Vinhomes tại chân đèo Hải Vân, phường Hòa Hiệp Bắc, quận Liên Chiểu, TP Đà Nẵng, ôm trọn vịnh Nam Chơn thơ mộng. Dự án Vinhome Hải Vân Bay quy mô 512ha, tổng vốn đầu tư 44.000 tỷ đồng được định vị trở thành “thủ phủ” bất động sản cao cấp phía Tây Bắc Đà Nẵng, kết nối trực tiếp Quốc lộ 1A, hầm Hải Vân 2 và cao tốc La Sơn – Túy Loan. Trong bài viết này, quý khách sẽ hiểu rõ Vin Hải Vân có thực sự xứng đáng để xuống tiền giai đoạn đầu hay không. Hãy tiếp tục đọc phân tích chi tiết của Lưu Trung Quân – CEO SaleReal với 15 năm kinh nghiệm bất động sản và 11 năm bán dự án Vinhomes dưới đây. Với pháp lý minh bạch, đã được Thủ tướng phê duyệt, Vinhomes Hải Vân Bay khẳng định giá trị đầu tư vượt trội và tiềm năng phát triển bền vững.",
+   "sections": [
+    {
+     "title": "Vinhomes Hải Vân Bay",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Vin-HaiVanBay-B-a8d2d612ce.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Mô tả dự án",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Vị trí tâm điểm du lịch – giao thương",
+     "subtitle": "VỊ TRÍ VINHOMES LÀNG VÂN Ở ĐÂU? TẠI SAO NHÀ ĐẦU TƯ LẠI LỰA CHỌN",
+     "cards": [],
+     "text": [
+      "Vinhomes Hải Vân Bay sở hữu vị trí “vàng” tại vịnh Nam Chơn, dưới chân đèo Hải Vân, nơi được mệnh danh là “thiên hạ đệ nhất hùng quan”. Với thế đất “lưng tựa núi, mặt hướng biển”, dự án không chỉ có giá trị phong thủy cao mà còn mang lại tầm nhìn ngoạn mục với bãi cát trắng mịn, nước biển trong xanh, và không gian biệt lập yên bình.",
+      "Vị trí Vinhomes Làng Vân ở tại phường Hòa Hiệp Bắc, quận Liên Chiểu, TP. Đà Nẵng, nằm ngay chân đèo Hải Vân – cung đường đèo đẹp nhất Việt Nam. Dự án được bao bọc bởi vịnh Nam Chơn, ba mặt giáp biển Đông và lưng tựa dãy núi Hải Vân hùng vĩ.",
+      "Từ đây, cư dân chỉ mất khoảng 20 phút đến trung tâm Đà Nẵng, 30 phút đến sân bay quốc tế, và kết nối trực tiếp với các tuyến giao thông huyết mạch như quốc lộ 1A, hầm Hải Vân 2, cao tốc La Sơn – Túy Loan, đồng thời liền kề khu kinh tế Chân Mây – Lăng Cô (Huế)."
+     ],
+     "images": [
+      "/sites/novasky/images/Vi-tri-Vinhomes-Hai-Van-Bay-1536x1329-1-b781f013d7.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Cuộc sống thăng hoa tiện ích tại vinhomes LÀNG VÂN?",
+     "subtitle": "TTTM Vincom Open Mall 11ha",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/vincom-open-mall-vinhomes-hai-van-edc858a9a2.webp",
+      "/sites/novasky/images/vinmec-vinhomes-hai-van-73a1bc8951.webp",
+      "/sites/novasky/images/vinwonders-vinhomes-hai-van-abff16c75a.webp",
+      "/sites/novasky/images/beach-club-vinhome-hai-van-f0d23422e9.webp",
+      "/sites/novasky/images/tro-choi-tren-bien-vin-lang-van-ca331c7441.webp",
+      "/sites/novasky/images/trung-tam-hoi-nghi-vin-hai-van-a3cc2527cb.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Tổng mặt bằng Vinhomes Hải Vân Bay",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/TMB-LANG-VAN-NVS-01-1-scaled-4b2426efc1.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/anh-pc-up-web-01-1-4dab178279.webp",
+      "/sites/novasky/images/anh-pc-up-web-10-1-282305e6ef.webp",
+      "/sites/novasky/images/anh-pc-up-web-09-1-adbabb5b1f.webp"
+     ],
+     "links": [
+      {
+       "label": "+16",
+       "href": "/sites/novasky/images/anh-pc-up-web-09-1-adbabb5b1f.webp"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/1784881450431_2290345603198120760_g4816606825086008872_fcd-9b52e0a9bd.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Bạn đang quan tâm dự án  Vinhomes Hải Vân Bay",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/": {
+   "path": "/en/",
+   "title": "NOVASKY",
+   "lang": "en",
+   "kind": "home",
+   "image": "/sites/novasky/images/image-10-61f8c34161.webp",
+   "description": "Trên hành trình phát triển, NOVASKY từng bước khẳng định vị thế bằng chất lượng dịch vụ, sự chuyên nghiệp và tinh thần trách nhiệm trong từng giao dịch.",
+   "sections": [
+    {
+     "title": "NOVASKY",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/NVS-web-banner-01a-321d0c26df.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hành trình kiến tạo niềm tin",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Trên hành trình phát triển, NOVASKY từng bước khẳng định vị thế bằng chất lượng dịch vụ, sự chuyên nghiệp và tinh thần trách nhiệm trong từng giao dịch. Từ những thương vụ đầu tiên đến các dự án quy mô hàng nghìn tỷ đồng, mỗi dấu ấn đều phản ánh tầm nhìn dài hạn, sự chuẩn mực và cam kết đồng hành bền vững cùng khách hàng và đối tác."
+     ],
+     "images": [],
+     "links": [
+      {
+       "label": "Về chúng tôi",
+       "href": "/gioi-thieu/"
+      },
+      {
+       "label": "Về chúng tôi",
+       "href": "/gioi-thieu/"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "“NOVASKY không chỉ đi tìm thành công cho riêng mình. Chúng tôi đi tìm giá trị cho cộng đồng, hạnh phúc cho khách hàng và niềm tự hào cho mỗi người Việt Nam.”",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Kiến tạo giá trị sống, lan tỏa thịnh vượng và phát triển bền vững.",
+     "subtitle": "NOVASKY",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Layer_1-03aed952f9.webp",
+      "/sites/novasky/images/Rectangle-18662-fce2b58ee8.webp",
+      "/sites/novasky/images/image-13-95c5e32785.webp",
+      "/sites/novasky/images/Rectangle-18663-6aaa369e87.webp",
+      "/sites/novasky/images/image-15-3b5c45d508.webp",
+      "/sites/novasky/images/Rectangle-18664-348b0f5867.webp",
+      "/sites/novasky/images/image-17-06ecdb189a.webp",
+      "/sites/novasky/images/Rectangle-18665-8cda004310.webp",
+      "/sites/novasky/images/logo-novasky-bd5bb083ea.webp",
+      "/sites/novasky/images/Rectangle-18661-88fd17624b.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Với vai trò đối tác chiến lược của các chủ đầu tư hàng đầu, NOVASKY không ngừng kết nối những sản phẩm chất lượng, mang đến giá trị bền vững cho khách hàng và nhà đầu tư.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Frame-2144773440-1-dc685c4fe7.webp",
+      "/sites/novasky/images/Frame-2144773441-1-577278644d.webp",
+      "/sites/novasky/images/Logo-MIK-Group-1-removebg-preview-1-7f8e3d4b7f.webp",
+      "/sites/novasky/images/Logo-Cong-ty-CP-Tap-doan-Ecopark-1-1-46f9ae00ed.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Đi tìm giá trị cho cộng đồng, hạnh phúc cho khách hàng và niềm tự hào cho mỗi người Việt Nam.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [
+      {
+       "label": "HỒ SƠ NĂNG LỰC",
+       "href": "/sites/novasky/media/sample-pdf-6aba4ca587.pdf"
+      },
+      {
+       "label": "LIÊN HỆ CHÚNG TÔI",
+       "href": "/lien-he/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/chinh-sach-bao-mat-en/": {
+   "path": "/en/chinh-sach-bao-mat-en/",
+   "title": "Privacy Policy",
+   "lang": "en",
+   "kind": "policy",
+   "image": "",
+   "description": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis",
+   "sections": [
+    {
+     "title": "Privacy Policy",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18647-7f766df6bf.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "The standard Lorem Ipsum passage, used since 1966",
+     "subtitle": "Section 1.10.32 of “de Finibus Bonorum et Malorum”, written by Cicero in 45 BC",
+     "cards": [],
+     "text": [
+      "“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.”",
+      "“Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?”",
+      "“But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?”",
+      "“At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.”"
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/dieu-khoan-dieu-kien-en/": {
+   "path": "/en/dieu-khoan-dieu-kien-en/",
+   "title": "Terms & Conditions",
+   "lang": "en",
+   "kind": "policy",
+   "image": "",
+   "description": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis",
+   "sections": [
+    {
+     "title": "Terms & Conditions",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18647-7f766df6bf.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "The standard Lorem Ipsum passage, used since 1966",
+     "subtitle": "Section 1.10.32 of “de Finibus Bonorum et Malorum”, written by Cicero in 45 BC",
+     "cards": [],
+     "text": [
+      "“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.”",
+      "“Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?”",
+      "“But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?”",
+      "“At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.”"
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/du-an-en/": {
+   "path": "/en/du-an-en/",
+   "title": "Project",
+   "lang": "en",
+   "kind": "project-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "subtitle": "ONE CENTRAL, SAIGON",
+     "cards": [
+      {
+       "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/",
+       "image": "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+       "text": "THE MAGNOLIA PRIVATE RESIDENCES Investor : MIK Group Availability : Đang triển khai"
+      },
+      {
+       "title": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/",
+       "image": "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+       "text": "ONE CENTRAL, SAIGON Số 1 Phạm Ngũ Lão, Phường Sài Gòn, TP Hồ Chí Minh Investor : Masterise Home Availability : Đang triển khai"
+      },
+      {
+       "title": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/",
+       "image": "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+       "text": "VINHOMES GREEN PARADISE – CẦN GIỜ Siêu đô thị ESG++ Xanh - Thông minh - Sinh Thái & Tái sinh Hàng Đầu Thế Giới Investor : Vinhomes Availability : Đang triển khai"
+      },
+      {
+       "title": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/",
+       "image": "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+       "text": "VINHOMES HẢI VÂN BAY Làng Vân, phường Hòa Hiệp Bắc, quận Liên Chiểu, thành phố Đà Nẵng Investor : Vinhomes Availability : Đang triển khai"
+      },
+      {
+       "title": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/",
+       "image": "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp",
+       "text": "HANOI SEASONS GARDEN Dự án kiến tạo bản sắc giao cảm đô thị giữ liên hoàn giá trị sống Investor : Masterise Home Availability : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+      "/sites/novasky/images/image-35-cf7659c1af.webp",
+      "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+      "/sites/novasky/images/image-35-1-1858037c06.webp",
+      "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+      "/sites/novasky/images/image-35-2-059f316ca7.webp",
+      "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Bắc",
+       "href": "/en/project-category/du-an-mien-bac-en/"
+      },
+      {
+       "label": "miền Nam",
+       "href": "/en/project-category/du-an-mien-nam-en/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/en/project-category/du-an-mien-trung-en/"
+      },
+      {
+       "label": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/"
+      },
+      {
+       "label": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/"
+      },
+      {
+       "label": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/"
+      },
+      {
+       "label": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/"
+      },
+      {
+       "label": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/gioi-thieu-en/": {
+   "path": "/en/gioi-thieu-en/",
+   "title": "Introduction",
+   "lang": "en",
+   "kind": "about",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Introduction",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18695-b3044ef572.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hành trình kiến tạo niềm tin",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Trên hành trình phát triển, NOVASKY từng bước khẳng định vị thế bằng chất lượng dịch vụ, sự chuyên nghiệp và tinh thần trách nhiệm trong từng giao dịch. Từ những thương vụ đầu tiên đến các dự án quy mô hàng nghìn tỷ đồng, mỗi dấu ấn đều phản ánh tầm nhìn dài hạn, sự chuẩn mực và cam kết đồng hành bền vững cùng khách hàng và đối tác."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "“Vì tôi sẽ không thất bại trong đầu tư”",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Trong hơn 13 năm qua, hành trình của NOVASKY  là hành trình của niềm tin – bản lĩnh – và khát vọng vươn xa.",
+      "Từ những bước đi đầu tiên trên thị trường bất động sản, đến việc trở thành đối tác chiến lược của những chủ đầu tư hàng đầu như Vingroup, Masterise Homes, Ecopark, MIK Group, NOVASKY luôn giữ vững triết lý phát triển: “Đầu tư bằng trí tuệ – hành động bằng trách nhiệm – kiến tạo bằng niềm tin.”",
+      "Ở NOVASKY, mỗi dự án không chỉ là cơ hội kinh doanh, mà là cam kết mang lại giá trị bền vững cho khách hàng và cộng đồng. Chúng tôi tin rằng thành công chỉ có ý nghĩa khi nó được sẻ chia – sẻ chia niềm vui, thịnh vượng và cơ hội phát triển."
+     ],
+     "images": [
+      "/sites/novasky/images/Mask-group-4ae2e15f49.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hành trình kiến tạo niềm tin",
+     "subtitle": "Khởi đầu hành trình",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Screenshot_2-1-64f2d6ddf2.webp",
+      "/sites/novasky/images/Screenshot_1-1-7382dadfae.webp",
+      "/sites/novasky/images/Screenshot_3-1-65d4748e88.webp",
+      "/sites/novasky/images/Group-1000007975-1-825e761eab.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Định hướng kiến tạo giá trị",
+     "subtitle": "Tầm nhìn",
+     "cards": [],
+     "text": [
+      "Lấy khách hàng làm trọng tâm, không ngừng đổi mới để dẫn đầu thị trường bất động sản, tạo dựng những giá trị bền vững cho nhà đầu tư, đối tác và xã hội."
+     ],
+     "images": [
+      "/sites/novasky/images/Frame-2144773319-0c31d04fba.webp",
+      "/sites/novasky/images/Rectangle-18674-969bf3c86b.webp",
+      "/sites/novasky/images/Group-1000008045-c51acecb70.webp",
+      "/sites/novasky/images/Rectangle-18675-64f4efb890.webp",
+      "/sites/novasky/images/Group-1000008040-575034182f.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Giá Trị Dẫn Lối Thành Công",
+     "subtitle": "Trí",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Ellipse-377-cf7e95f946.webp",
+      "/sites/novasky/images/Frame-2144773362-4d5aab67a4.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Đội ngũ kiến tạo giá trị",
+     "subtitle": "Bà Vũ Thị Bích Liên",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18698-cc6147647c.webp",
+      "/sites/novasky/images/Rectangle-18682-2-9fd907ca07.webp",
+      "/sites/novasky/images/Xuan-Thang-1-3a86d10c8e.webp",
+      "/sites/novasky/images/Rectangle-18682-f003f9a17d.webp",
+      "/sites/novasky/images/Rectangle-18682-1-f8a896752f.webp",
+      "/sites/novasky/images/Nguyen-Pham-Phap-1-1-75fbfd5a36.webp",
+      "/sites/novasky/images/TNP03200-1-25d8316354.webp",
+      "/sites/novasky/images/NOVASKY8582-1-cb262dd1f2.webp",
+      "/sites/novasky/images/23-1-263984-1-a83067aa02.webp",
+      "/sites/novasky/images/Nguyen-Thi-Bich-Thao-1-63da50ab4e.webp",
+      "/sites/novasky/images/Hoang-Dao-1-cb69fbe96e.webp",
+      "/sites/novasky/images/Bui-Van-Thanh3-1-10454e24ae.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Với vai trò đối tác chiến lược của các chủ đầu tư hàng đầu, NOVASKY không ngừng kết nối những sản phẩm chất lượng, mang đến giá trị bền vững cho khách hàng và nhà đầu tư.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Frame-2144773440-1-dc685c4fe7.webp",
+      "/sites/novasky/images/Frame-2144773441-1-577278644d.webp",
+      "/sites/novasky/images/Logo-MIK-Group-1-removebg-preview-1-7f8e3d4b7f.webp",
+      "/sites/novasky/images/Logo-Cong-ty-CP-Tap-doan-Ecopark-1-1-46f9ae00ed.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thư viện",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/vinhomes-west-point-b447d0c558.webp",
+      "/sites/novasky/images/vinhomes-dragon-bay-c1afaf5936.webp",
+      "/sites/novasky/images/vinhomes-grand-park-318975913e.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Dấu Ấn Phát Triển",
+     "subtitle": "Thành tích 2025",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Group-1000007996-6303536dbc.webp",
+      "/sites/novasky/images/Rectangle-18685-5cba2d64c3.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Đi tìm giá trị cho cộng đồng, hạnh phúc cho khách hàng và niềm tự hào cho mỗi người Việt Nam.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [
+      {
+       "label": "HỒ SƠ NĂNG LỰC",
+       "href": "/sites/novasky/media/Profile-NOVASKY-2026_Ban-full-52cf18287d.pdf"
+      },
+      {
+       "label": "LIÊN HỆ CHÚNG TÔI",
+       "href": "/lien-he/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/lien-he-en/": {
+   "path": "/en/lien-he-en/",
+   "title": "Contact",
+   "lang": "en",
+   "kind": "contact",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Contact",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/phone-be3fd9c849.webp",
+      "/sites/novasky/images/email-75bc886a05.webp",
+      "/sites/novasky/images/world-wide-web-524ad176ae.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Liên hệ với chúng tôi",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/project-category/du-an-mien-bac-en/": {
+   "path": "/en/project-category/du-an-mien-bac-en/",
+   "title": "Dự án miền Bắc Archives",
+   "lang": "en",
+   "kind": "project-category",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Grand Marina Saigon",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/image-7-1-abd7df9d4b.webp"
+     ],
+     "links": [
+      {
+       "label": "VIEW DETAILS",
+       "href": "/en/?post_type=project&p=1431"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+     "subtitle": "HANOI SEASONS GARDEN",
+     "cards": [
+      {
+       "title": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/",
+       "image": "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+       "text": "THE MAGNOLIA PRIVATE RESIDENCES Investor : MIK Group Availability : Đang triển khai"
+      },
+      {
+       "title": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/",
+       "image": "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp",
+       "text": "HANOI SEASONS GARDEN Dự án kiến tạo bản sắc giao cảm đô thị giữ liên hoàn giá trị sống Investor : Masterise Home Availability : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/MIK-The-Magnolia-A-711x400-a9557bb2a1.webp",
+      "/sites/novasky/images/image-35-cf7659c1af.webp",
+      "/sites/novasky/images/Lumiere-Hanoi-Seasons-Garden-A-711x400-931e92fc87.webp",
+      "/sites/novasky/images/image-35-1-1858037c06.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Bắc",
+       "href": "/en/project-category/du-an-mien-bac-en/"
+      },
+      {
+       "label": "miền Nam",
+       "href": "/en/project-category/du-an-mien-nam-en/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/en/project-category/du-an-mien-trung-en/"
+      },
+      {
+       "label": "THE MAGNOLIA PRIVATE RESIDENCES",
+       "href": "/du-an/the-magnolia-private-residences/"
+      },
+      {
+       "label": "HANOI SEASONS GARDEN",
+       "href": "/du-an/hanoi-seasons-garden/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/project-category/du-an-mien-nam-en/": {
+   "path": "/en/project-category/du-an-mien-nam-en/",
+   "title": "Dự án miền Nam Archives",
+   "lang": "en",
+   "kind": "project-category",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Grand Marina Saigon",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/image-7-1-abd7df9d4b.webp"
+     ],
+     "links": [
+      {
+       "label": "VIEW DETAILS",
+       "href": "/en/?post_type=project&p=1431"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "ONE CENTRAL, SAIGON",
+     "subtitle": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+     "cards": [
+      {
+       "title": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/",
+       "image": "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+       "text": "ONE CENTRAL, SAIGON Số 1 Phạm Ngũ Lão, Phường Sài Gòn, TP Hồ Chí Minh Investor : Masterise Home Availability : Đang triển khai"
+      },
+      {
+       "title": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/",
+       "image": "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+       "text": "VINHOMES GREEN PARADISE – CẦN GIỜ Siêu đô thị ESG++ Xanh - Thông minh - Sinh Thái & Tái sinh Hàng Đầu Thế Giới Investor : Vinhomes Availability : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Mas-One-central-saigon-A-711x400-88ce5c69b8.webp",
+      "/sites/novasky/images/image-35-1-1858037c06.webp",
+      "/sites/novasky/images/Thumbnail-Vin-Can-Gio-711x400-acb764c81f.webp",
+      "/sites/novasky/images/image-35-2-059f316ca7.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Bắc",
+       "href": "/en/project-category/du-an-mien-bac-en/"
+      },
+      {
+       "label": "miền Nam",
+       "href": "/en/project-category/du-an-mien-nam-en/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/en/project-category/du-an-mien-trung-en/"
+      },
+      {
+       "label": "ONE CENTRAL, SAIGON",
+       "href": "/du-an/one-central-saigon/"
+      },
+      {
+       "label": "VINHOMES GREEN PARADISE – CẦN GIỜ",
+       "href": "/du-an/vinhomes-green-paradise/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/project-category/du-an-mien-trung-en/": {
+   "path": "/en/project-category/du-an-mien-trung-en/",
+   "title": "Dự án miền Trung Archives",
+   "lang": "en",
+   "kind": "project-category",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Villa Park",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/image-1-3-28b2e6d627.webp"
+     ],
+     "links": [
+      {
+       "label": "VIEW DETAILS",
+       "href": "/en/?post_type=project&p=1422"
+      }
+     ],
+     "body": ""
+    },
+    {
+     "title": "VINHOMES HẢI VÂN BAY",
+     "subtitle": "",
+     "cards": [
+      {
+       "title": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/",
+       "image": "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+       "text": "VINHOMES HẢI VÂN BAY Làng Vân, phường Hòa Hiệp Bắc, quận Liên Chiểu, thành phố Đà Nẵng Investor : Vinhomes Availability : Đang triển khai"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Vin-HaiVanBay-A-711x400-8317ea3c23.webp",
+      "/sites/novasky/images/image-35-2-059f316ca7.webp"
+     ],
+     "links": [
+      {
+       "label": "miền Bắc",
+       "href": "/en/project-category/du-an-mien-bac-en/"
+      },
+      {
+       "label": "miền Nam",
+       "href": "/en/project-category/du-an-mien-nam-en/"
+      },
+      {
+       "label": "miền Trung",
+       "href": "/en/project-category/du-an-mien-trung-en/"
+      },
+      {
+       "label": "VINHOMES HẢI VÂN BAY",
+       "href": "/du-an/vinhomes-hai-van-bay/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/su-kien-en/": {
+   "path": "/en/su-kien-en/",
+   "title": "Sự kiện",
+   "lang": "en",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "LATEST POSTS",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "No news articles are available in English."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/tin-tuc-en/": {
+   "path": "/en/tin-tuc-en/",
+   "title": "News",
+   "lang": "en",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "News",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "FEATURED POSTS",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "No news articles are available in English."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/tin-tuc-noi-bo-en/": {
+   "path": "/en/tin-tuc-noi-bo-en/",
+   "title": "Tin tức nội bộ",
+   "lang": "en",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Tin tức nội bộ",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "FEATURED POSTS",
+     "subtitle": "LATEST POSTS",
+     "cards": [],
+     "text": [
+      "No news articles are available in English."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/tin-tuc-thi-truong-en/": {
+   "path": "/en/tin-tuc-thi-truong-en/",
+   "title": "Tin tức thị trường",
+   "lang": "en",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Tin tức thị trường",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "FEATURED POSTS",
+     "subtitle": "LATEST POSTS",
+     "cards": [],
+     "text": [
+      "No news articles are available in English."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/en/tuyen-dung-en/": {
+   "path": "/en/tuyen-dung-en/",
+   "title": "Recruitment",
+   "lang": "en",
+   "kind": "careers",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Recruitment",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/tuyen-dung-d99ce2ca69.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Văn hóa làm việc",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Sự phát triển mạnh về nguồn lực con người và sự đầu tư lớn cho cơ sở vật chất của Ban Lãnh Đạo, NOVASKY  đã dần từng bước khẳng định thương hiệu và uy tín của mình trên thị trường Bất động sản.",
+      "Chính sách nhân sự được xây dựng với mục đích đưa nguồn nhân lực trở thành một ưu thế cạnh tranh của Công ty, được thể hiện đồng bộ từ chính sách tuyển dụng, đào tạo – phát triển, lương – thưởng – phúc lợi, các chế độ đãi ngộ, môi trường làm việc và phát triển văn hóa doanh nghiệp để giữ người giỏi, thu hút nhân tài, tạo điều kiện cho tất cả cán bộ nhân viên được làm việc tốt nhất, được phát triển nghề nghiệp và gắn bó lâu dài với Công ty."
+     ],
+     "images": [
+      "/sites/novasky/images/Group-1000008228-1-08e3f9f9a4.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Môi trường làm việc",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Chúng tôi luôn cố gắng nuôi dưỡng một môi trường nơi nhân viên có thể phát triển và thành công. Đây cũng là lợi thế cạnh tranh của chúng tôi trên thị trường lao động. Những chương trình đào tạo của NOVASKY nhằm hướng đến việc cung cấp các công cụ nhận thức và tạo cho nhân viên đạt được sự phát triển hoàn thiện nhất.",
+      "Với chúng tôi, phương pháp đào tạo cũng quan trọng như kết quả đào tạo. Chúng tôi vươn tới vị trí là công ty hàng đầu bởi sự tôn trọng quyền của mỗi cá nhân, tập thể chúng tôi cùng làm việc, và bằng những cam kết về tuân thủ luật pháp và tài chính."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Cơ hội thăng tiến",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Chúng tôi tin rằng đầu tư cho đào tạo là đầu tư cho sự thành công trong tương lai của công ty và cho cả chính các bạn. Và chắc chắn rằng, năng lực của các bạn sẽ được nâng lên từng trong môi trường làm việc tại NOVASKY, đó là học hỏi những đồng nghiệp xuất sắc, đó là được đào tạo bởi chuyên gia của công ty bằng các khóa học bài bản.",
+      "Hoạt động đào tạo được tổ chức thường xuyên nhằm xây dựng và phát triển nguồn nhân lực đủ về số lượng với chất lượng chuyên môn cao đáp ứng yêu cầu công việc. Đồng thời, tạo cơ hội cho CBNV phấn đấu, thăng tiến thông qua việc tự học tập và rèn luyện."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hoạt động nội bộ",
+     "subtitle": "Vinh danh cá nhân/tập thể xuất sắc tại đại tiệc Year End Party 2021",
+     "cards": [],
+     "text": [
+      "Với mục tiêu xây dựng văn hóa chia sẻ, đoàn kết, các hoạt động nội bộ là không thể thiếu nhằm xây dựng một tập thể chung một mục tiêu, chung một triết lý. Team building Du lịch hàng năm Chương trình khen thưởng và vinh danh Tháng/Quý Chương trình tổng kết Year End Party hàng năm Các hoạt động đào tạo kỹ năng"
+     ],
+     "images": [
+      "/sites/novasky/images/img-career-i-2-24aa7ade9d.webp",
+      "/sites/novasky/images/img-career-i-1-f149a0ef6e.webp",
+      "/sites/novasky/images/img-career-i-3-1dfe5b7537.webp",
+      "/sites/novasky/images/img-career-i-4-467de68f82.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thông tin tuyển dụng",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/gioi-thieu/": {
+   "path": "/gioi-thieu/",
+   "title": "Giới thiệu",
+   "lang": "vi",
+   "kind": "about",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Giới thiệu",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18695-b3044ef572.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hành trình kiến tạo niềm tin",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Trên hành trình phát triển, NOVASKY từng bước khẳng định vị thế bằng chất lượng dịch vụ, sự chuyên nghiệp và tinh thần trách nhiệm trong từng giao dịch. Từ những thương vụ đầu tiên đến các dự án quy mô hàng nghìn tỷ đồng, mỗi dấu ấn đều phản ánh tầm nhìn dài hạn, sự chuẩn mực và cam kết đồng hành bền vững cùng khách hàng và đối tác."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "“Vì tôi sẽ không thất bại trong đầu tư”",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Trong hơn 13 năm qua, hành trình của NOVASKY  là hành trình của niềm tin – bản lĩnh – và khát vọng vươn xa.",
+      "Từ những bước đi đầu tiên trên thị trường bất động sản, đến việc trở thành đối tác chiến lược của những chủ đầu tư hàng đầu như Vingroup, Masterise Homes, Ecopark, MIK Group, NOVASKY luôn giữ vững triết lý phát triển: “Đầu tư bằng trí tuệ – hành động bằng trách nhiệm – kiến tạo bằng niềm tin.”",
+      "Ở NOVASKY, mỗi dự án không chỉ là cơ hội kinh doanh, mà là cam kết mang lại giá trị bền vững cho khách hàng và cộng đồng. Chúng tôi tin rằng thành công chỉ có ý nghĩa khi nó được sẻ chia – sẻ chia niềm vui, thịnh vượng và cơ hội phát triển."
+     ],
+     "images": [
+      "/sites/novasky/images/Sep-Lien-Logo-NVS-593e3b0a89.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hành trình kiến tạo niềm tin",
+     "subtitle": "Khởi đầu hành trình",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Screenshot_2-1-64f2d6ddf2.webp",
+      "/sites/novasky/images/Screenshot_1-1-7382dadfae.webp",
+      "/sites/novasky/images/Screenshot_3-1-65d4748e88.webp",
+      "/sites/novasky/images/Group-1000007975-1-825e761eab.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Định hướng kiến tạo giá trị",
+     "subtitle": "Tầm nhìn",
+     "cards": [],
+     "text": [
+      "Lấy khách hàng làm trọng tâm, không ngừng đổi mới để dẫn đầu thị trường bất động sản, tạo dựng những giá trị bền vững cho nhà đầu tư, đối tác và xã hội."
+     ],
+     "images": [
+      "/sites/novasky/images/Frame-2144773319-0c31d04fba.webp",
+      "/sites/novasky/images/Rectangle-18674-969bf3c86b.webp",
+      "/sites/novasky/images/Group-1000008045-c51acecb70.webp",
+      "/sites/novasky/images/Rectangle-18675-64f4efb890.webp",
+      "/sites/novasky/images/Group-1000008040-575034182f.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Giá Trị Dẫn Lối Thành Công",
+     "subtitle": "Trí",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Ellipse-377-cf7e95f946.webp",
+      "/sites/novasky/images/Frame-2144773362-4d5aab67a4.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Đội ngũ kiến tạo giá trị",
+     "subtitle": "Bà Vũ Thị Bích Liên",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Rectangle-18698-cc6147647c.webp",
+      "/sites/novasky/images/Rectangle-18682-2-9fd907ca07.webp",
+      "/sites/novasky/images/Xuan-Thang-1-3a86d10c8e.webp",
+      "/sites/novasky/images/Rectangle-18682-f003f9a17d.webp",
+      "/sites/novasky/images/Rectangle-18682-1-f8a896752f.webp",
+      "/sites/novasky/images/Nguyen-Pham-Phap-1-1-75fbfd5a36.webp",
+      "/sites/novasky/images/TNP03200-1-25d8316354.webp",
+      "/sites/novasky/images/NOVASKY8582-1-cb262dd1f2.webp",
+      "/sites/novasky/images/23-1-263984-1-a83067aa02.webp",
+      "/sites/novasky/images/Hoang-Dao-1-cb69fbe96e.webp",
+      "/sites/novasky/images/Bui-Van-Thanh3-1-10454e24ae.webp",
+      "/sites/novasky/images/NOVASKY3802-1-24d4bc87a2.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Với vai trò đối tác chiến lược của các chủ đầu tư hàng đầu, NOVASKY không ngừng kết nối những sản phẩm chất lượng, mang đến giá trị bền vững cho khách hàng và nhà đầu tư.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Frame-2144773440-1-dc685c4fe7.webp",
+      "/sites/novasky/images/Frame-2144773441-1-577278644d.webp",
+      "/sites/novasky/images/Logo-MIK-Group-1-removebg-preview-1-7f8e3d4b7f.webp",
+      "/sites/novasky/images/Logo-Cong-ty-CP-Tap-doan-Ecopark-1-1-46f9ae00ed.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thư viện",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/YEP-2025-9f91c49eb1.webp",
+      "/sites/novasky/images/6-Thang-2026-2-7c79f5b4e5.webp",
+      "/sites/novasky/images/tbd-2026-ca6df58e32.webp",
+      "/sites/novasky/images/Novacup-2025-b61ecc2e60.webp",
+      "/sites/novasky/images/PICK-2025-6dfbb4212b.webp",
+      "/sites/novasky/images/6-thang-dau-nam-2026-9e4bd145af.webp",
+      "/sites/novasky/images/cam-xuc-YEP-2025-5a91f45523.webp",
+      "/sites/novasky/images/kich-no-doanh-so-dc99f524c6.webp",
+      "/sites/novasky/images/leadership-c67de8c51b.webp",
+      "/sites/novasky/images/Suc-Manh-Doan-Ket-Cham-Dinh-Vinh-Quang-b0d0bf2c7e.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Dấu Ấn Phát Triển",
+     "subtitle": "Thành tích 2026",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/Group-1000007996-6303536dbc.webp",
+      "/sites/novasky/images/658911613_934775465959207_239880158073436582_n-f3bb288d5e.webp",
+      "/sites/novasky/images/IMG_1683-9b610e1970.webp",
+      "/sites/novasky/images/z7790732507192_4df36e3818145913fee4fd0fc56e3582-95cd51f7a2.webp",
+      "/sites/novasky/images/top-1-TMDV-26006aa536.webp",
+      "/sites/novasky/images/SMC-7c319cfde6.webp",
+      "/sites/novasky/images/z7475694701856_66333c5b97d54a67c9b9894dada654ed-cbeba1a943.webp",
+      "/sites/novasky/images/z7475694711150_ff0ecb068ec0d500bf195d822ce57ba6-4c3e51b2b2.webp",
+      "/sites/novasky/images/z7475694716027_03bcce334744d4aabb48c9658007e415-ea2ebe3561.webp",
+      "/sites/novasky/images/z7475694724018_e3a109e96186e42963835c55fef50888-7bb0eb4ae1.webp",
+      "/sites/novasky/images/z7475694733558_ae4c76c11c4c6dda17c8ad8270cd8a1e-d3818f9e36.webp",
+      "/sites/novasky/images/581918201_832475362855885_8532036935136961959_n-30f670197b.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Đi tìm giá trị cho cộng đồng, hạnh phúc cho khách hàng và niềm tự hào cho mỗi người Việt Nam.",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [
+      {
+       "label": "HỒ SƠ NĂNG LỰC",
+       "href": "/sites/novasky/media/Profile-NOVASKY-2026_Ban-full-52cf18287d.pdf"
+      },
+      {
+       "label": "LIÊN HỆ CHÚNG TÔI",
+       "href": "/lien-he/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/lien-he/": {
+   "path": "/lien-he/",
+   "title": "Liên hệ",
+   "lang": "vi",
+   "kind": "contact",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Liên hệ",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/lien-he-2-1c6a368dce.webp",
+      "/sites/novasky/images/phone-be3fd9c849.webp",
+      "/sites/novasky/images/email-75bc886a05.webp",
+      "/sites/novasky/images/world-wide-web-524ad176ae.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Liên hệ với chúng tôi",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/": {
+   "path": "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/",
+   "title": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+   "lang": "vi",
+   "kind": "article",
+   "image": "/sites/novasky/images/a1-2424a52bcf.webp",
+   "description": "Phú Mỹ Hưng từng thay đổi diện mạo phía Nam, còn Thủ Thiêm định hình cực tài chính phía Đông TP.HCM. Tại Hải Phòng, việc mở rộng không gian phát triển đô thị",
+   "sections": [],
+   "body": "07-2026 <p><strong>Phú Mỹ Hưng từng thay đổi diện mạo phía Nam, còn Thủ Thiêm định hình cực tài chính phía Đông TP.HCM. Tại Hải Phòng, việc mở rộng không gian phát triển đô thị về Bắc sông Cấm đang đưa khu vực Thủy Nguyên vào chu kỳ tương tự. Diễn biến của thị trường trong nửa đầu năm 2026 cho thấy dòng vốn không còn đứng ngoài quan sát mà bắt đầu đổ về tọa độ tăng trưởng mới của thành phố cảng – Vinhomes Royal Island trên đảo Vũ Yên.</strong></p> <h2><strong>Quy hoạch vẽ lại bản đồ tăng trưởng</strong></h2> <p>Hơn 30 năm trước, nơi được xem là “phố nhà giàu” Phú Mỹ Hưng (TP.HCM) chỉ là vùng đầm lầy, hoang hóa. Bước ngoặt đến khi quy hoạch Khu đô thị Nam Sài Gòn được triển khai cùng đại lộ Nguyễn Văn Linh dài gần 18 km được xây dựng, tạo trục giao thông xương sống và mở đường cho sự lột xác của cả khu vực.</p> <p>Thủ Thiêm cũng theo quỹ đạo tương tự. Từ bán đảo còn nhiều bãi bồi bên kia sông Sài Gòn, khu vực được định hướng trở thành trung tâm tài chính quốc tế của TP.HCM. Hạ tầng trọng điểm như hầm vượt sông Sài Gòn, đại lộ Mai Chí Thọ, cầu Thủ Thiêm 1, 2 lần lượt hoàn thiện, tạo cú hích lớn cho thị trường bất động sản.</p> <p>Điểm chung của Phú Mỹ Hưng và Thủ Thiêm không nằm ở xuất phát điểm mà ở việc quy hoạch đã thay đổi giá trị của một vùng đất, từ đó thu hút dân cư, doanh nghiệp, dòng vốn và hình thành mặt bằng giá mới. Tại phía Bắc, Hải Phòng hiện đang đi theo lộ trình này.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a1-2424a52bcf.webp\"/><figcaption>Quy hoạch Hải Phòng mở rộng không gian đô thị về phía Bắc sông Cấm – Thủy Nguyên</figcaption></figure> <p>Theo quy hoạch giai đoạn 2021 – 2030, tầm nhìn đến năm 2050, thành phố sẽ phát triển theo mô hình đa cực. Trong đó, Bắc sông Cấm – Thủy Nguyên được định vị là đô thị mới, trung tâm hành chính – dịch vụ hiện đại.</p> <p>Song hành là mạng lưới hạ tầng ngày càng hoàn thiện, với cầu Hoàng Gia kết nối nội đô hiện hữu và đảo Vũ Yên đã đưa vào khai thác. Cùng với đó, các dự án cầu Ngô Quyền, cầu Nguyễn Trãi và hệ thống cao tốc, vành đai, cảng biển quốc tế tạo kết nối liền mạch cho toàn khu vực cũng như liên vùng kinh tế trọng điểm phía Bắc.</p> <p>Theo ông Đỗ Hữu Huỳnh, Chủ tịch Hiệp hội Bất động sản Hải Phòng (HPREA), quy hoạch, hạ tầng, FDI cùng sự phát triển của công nghiệp công nghệ cao, logistics và kinh tế biển đang tạo nền tảng cho nhu cầu lớn về bất động sản chất lượng cao tại Thủy Nguyên.</p> <p>Thực tế thị trường cho thấy rõ xu hướng này. Báo cáo của HPREA cho biết, trong 6 tháng đầu năm 2026, thị trường sơ cấp Hải Phòng ghi nhận 1.359 giao dịch. Đáng chú ý, phân khúc thấp tầng tiếp tục dẫn dắt thanh khoản, với nguồn cung và giao dịch tập trung chủ yếu tại Thủy Nguyên.</p> <h2><strong>Vũ Yên có cơ hội lặp lại “thập kỷ vàng” của Phú Mỹ Hưng và Thủ Thiêm</strong></h2> <p>Trong mỗi chu kỳ phát triển đô thị, giá trị lớn nhất thường thuộc về những dự án nằm ở trung tâm cực tăng trưởng ngay từ giai đoạn đầu. Đó từng là Phú Mỹ Hưng của Nam Sài Gòn và sau này là Thủ Thiêm của phía Đông TP.HCM.</p> <p>Với Hải Phòng, Vinhomes Royal Island đang sở hữu vị thế tương tự khi nằm ngay trung tâm Bắc sông Cấm – Thủy Nguyên – khu vực được định hướng trở thành hạt nhân phát triển mới của thành phố Cảng. Điểm đáng chú ý là Vinhomes Royal Island không còn là câu chuyện của quy hoạch trên giấy mà đã đi vào vận hành thực tế.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a2-1-d87518be6e.webp\"/><figcaption>Vinhomes Royal Island dẫn đầu thanh khoản thị trường 6 tháng đầu năm 2026 tại Hải Phòng</figcaption></figure> <p>Sau hơn hai năm phát triển, đại đô thị đã hình thành cộng đồng cư dân đông đảo. Nhiều hạng mục hạ tầng và hệ tiện ích quy mô lớn đi vào vận hành, từ VinWonders &amp; Safari, sân golf 36 hố, Vinpearl Horse Academy, Vincom Mega Mall Royal Island, phố đi bộ công viên Vũ Yên đến bến du thuyền cao cấp Royal Marina. Nền tảng này giúp dự án bước sang giai đoạn tạo giá trị khai thác thực, thay vì chỉ dựa trên kỳ vọng tăng giá.</p> <p>Thực tế, những tài sản tạo mức tăng giá mạnh nhất trong các chu kỳ trước đều có một mẫu số chung: nằm ở trung tâm cực tăng trưởng, hưởng lợi trực tiếp từ hạ tầng và là nơi dòng người dịch chuyển đến sinh sống, làm việc, tiêu dùng. Đây cũng chính là những gì đang diễn ra tại Vũ Yên.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a3-1-ef54a88961.webp\"/><figcaption>Vinhomes Royal Island là dự án hiếm hoi sở hữu một bến du thuyền cao cấp, đáp ứng nhu cầu hưởng thụ cuộc sống của tầng lớp cư dân thượng lưu</figcaption></figure> <p>Bên cạnh lợi thế vị trí, đại đô thị còn hưởng lợi từ quá trình dịch chuyển trung tâm hành chính, dòng vốn FDI, sự mở rộng của hệ thống khu công nghiệp và nhu cầu nhà ở cao cấp của đội ngũ chuyên gia, doanh nhân tại Hải Phòng.</p> <p>Nhờ đó, nhiều nhà đầu tư kỳ vọng, Bắc sông Cấm có thể bước vào “thập kỷ vàng” của bất động sản, tương tự những gì Nam Sài Gòn hay Thủ Thiêm từng trải qua khi quá trình đô thị hóa đạt điểm bùng nổ.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a4-1-2e10e30608.webp\"/><figcaption>Những căn biệt thự tại Vinhomes Royal Island đã sẵn sàng bàn giao mang tới chuẩn sống xanh bên cạnh các tiện ích cao cấp</figcaption></figure> <p>Số liệu từ HPREA cho thấy, ngay trong 6 tháng đầu năm 2026, Vinhomes Royal Island dẫn đầu thanh khoản phân khúc nhà thấp tầng, chiếm gần một nửa tổng giao dịch sơ cấp của toàn thị trường Hải Phòng. Con số cho thấy thị trường không chỉ phản ứng với yếu tố quy hoạch, mà còn ưu tiên những dự án đã hình thành hệ sinh thái hoàn chỉnh và có khả năng khai thác giá trị ngay.</p> <p>Nếu Phú Mỹ Hưng và Thủ Thiêm từng là những tài sản dẫn đầu trong chu kỳ mở rộng không gian đô thị của TP.HCM, thì với Hải Phòng, quá trình dịch chuyển trọng tâm phát triển về Bắc sông Cấm đang mở ra cơ hội tương tự cho những dự án nằm ở vị trí trung tâm. Tại đây, Vinhomes Royal Island đang là đại diện tiêu biểu, dẫn dắt chu kỳ tăng trưởng mới của bất động sản thành phố Cảng.</p> <p><strong>Theo báo Tiền Phong</strong></p> <a href=\"/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/\"> Bài viết tiếp </a>"
+  },
+  "/novasky-chinh-thuc-khai-truong-van-phong-tai-vinhomes-green-paradise-don-nhip-phat-trien-cua-dai-do-thi-bien/": {
+   "path": "/novasky-chinh-thuc-khai-truong-van-phong-tai-vinhomes-green-paradise-don-nhip-phat-trien-cua-dai-do-thi-bien/",
+   "title": "NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển",
+   "lang": "vi",
+   "kind": "article",
+   "image": "/sites/novasky/images/3aa-1792242890-081f0d2fdb.webp",
+   "description": "Sáng 17/10/2026, trong không khí rộn ràng của lễ hội Lân Sư Rồng, NOVASKY chính thức khai trương văn phòng bán hàng tại căn TĐ1A-TM671, thuộc Đại lộ Văn phòng",
+   "sections": [],
+   "body": "10-2026 <p><strong>Sáng 17/10/2026, trong không khí rộn ràng của lễ hội Lân Sư Rồng, NOVASKY chính thức khai trương văn phòng bán hàng tại căn TĐ1A-TM671, thuộc Đại lộ Văn phòng Kinh doanh Vinhomes Green Paradise Cần Giờ. Sự kiện diễn ra cùng thời điểm hơn 60 đại lý bất động sản từ Bắc tới Nam hội tụ, tạo nên không khí sôi động tại khu vực và mở ra điểm kết nối trực tiếp giữa đội ngũ tư vấn với khách hàng quan tâm đến dự án. </strong></p> <figure><img alt=\"\" src=\"/sites/novasky/images/1a-1792242824-7b02fc5fdd.webp\"/><figcaption>Toàn cảnh dọc Đại lộ Văn phòng Kinh doanh tại Vinhomes Green Paradise, nhộn nhịp ngày khai trương.</figcaption></figure> <p><strong>Hơn 60 đại lý hội tụ, khởi động nhịp giao thương tại Vịnh Tiên</strong></p> <p>Từ sáng sớm, Đại lộ Văn phòng Kinh doanh tại Vinhomes Green Paradise Cần Giờ đã trở nên nhộn nhịp trong tiếng trống rộn ràng của lễ hội Lân Sư Rồng. Hơn 60 đại lý chiến lược từ Bắc tới Nam đồng loạt khai trương văn phòng bán hàng, tạo nên bầu không khí sôi động tại khu vực.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/2aa-1792242855-cf02e54129.webp\"/><figcaption>Màn trình diễn Lân Sư Rồng tạo không khí sôi động trong ngày các đại lý đồng loạt khai trương văn phòng.</figcaption></figure> <p>iều thu hút sự chú ý của các đại lý và khách hàng là diện mạo dự án dần thay đổi sau hơn một năm thi công. Những dãy nhà phố đầu tiên đã sáng đèn, một số căn được Chủ đầu tư bố trí làm văn phòng kinh doanh và bắt đầu đón khách mỗi ngày. Cùng với hoạt động khai trương, tiếp đón và tư vấn trực tiếp, Đại lộ Văn phòng Kinh doanh đang từng bước hình thành điểm kết nối giữa các đại lý với khách hàng, nhà đầu tư quan tâm đến Vinhomes Green Paradise Cần Giờ.</p> <p><strong>Văn phòng NOVASKY chính thức hiện diện tại dự án, tăng cường kết nối trực tiếp với khách hàng</strong></p> <p>Trong số các văn phòng đi vào hoạt động dịp này, NOVASKY chính thức khai trương văn phòng tại căn TĐ1A-TM671, thuộc Đại lộ Văn phòng Kinh doanh của Vinhomes Green Paradise. Là đại lý F1, phân phối chiến lược dự án, NOVASKY sở hữu đội ngũ kinh doanh am hiểu thị trường, giàu kinh nghiệm, sẵn sàng đón tiếp, tư vấn và hỗ trợ khách hàng tìm hiểu các sản phẩm.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/3aa-1792242890-081f0d2fdb.webp\"/><figcaption>NOVASKY tưng bừng cắt băng khánh thành văn phòng tại căn TĐ1A-TM671, Đại lộ Văn phòng Kinh doanh Vinhomes Green Paradise.</figcaption></figure> <p>Với không gian khang trang, sạch sẽ cùng vị trí ngay tại dự án, văn phòng NOVASKY tạo điều kiện thuận tiện để khách hàng gặp gỡ đội ngũ tư vấn, trao đổi thông tin và tham quan thực tế dự án. Thông qua đó, khách hàng có thể tận mắt quan sát diện mạo dự án, theo dõi tiến độ thi công và cảm nhận những thay đổi đang diễn ra từng ngày tại Vinhomes Green Paradise. Đây cũng là cơ sở để khách hàng có thêm góc nhìn thực tế trước khi cân nhắc các lựa chọn an cư và đầu tư.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/4aa-1792242913-b295506f6b.webp\"/><figcaption>Đội ngũ kinh doanh NOVASKY sẵn sàng tư vấn và hỗ trợ khách hàng tìm hiểu Vinhomes Green Paradise.</figcaption></figure> <p>Kinh doanh. Lượng khách đến tìm hiểu dự án cùng hoạt động thường xuyên của các văn phòng kéo theo nhu cầu đi lại, ăn uống và sử dụng dịch vụ, tạo thêm dư địa phát triển các hoạt động thương mại tại khu vực.</p> <p>Trong giai đoạn đầu hình thành, Đại lộ Văn phòng Kinh doanh được kỳ vọng sẽ trở thành điểm kết nối giữa Chủ đầu tư, các đại lý và cộng đồng khách hàng khi hoạt động kinh doanh dần đi vào ổn định, đồng thời hệ thống tiện ích tại Vinhomes Green Paradise từng bước được triển khai.</p> <p><strong>Hạ tầng và hệ sinh thái tiện ích mở rộng sức hút thị trường Cần Giờ</strong></p> <p>Sự xuất hiện của các văn phòng kinh doanh tại Vinhomes Green Paradise diễn ra tron</p> <figure><img alt=\"\" src=\"/sites/novasky/images/5aa-1792242943-a4de8ed1d7.webp\"/><figcaption>Hệ sinh thái tiện ích tại Vinhomes Green Paradise được quy hoạch theo định hướng kết hợp không gian sống, nghỉ dưỡng, thương mại và giải trí.</figcaption></figure> <p>Trong bối cảnh đó, việc các đại lý mở văn phòng ngay tại dự án tạo thêm kênh tiếp cận trực tiếp cho khách hàng đang quan tâm đến thị trường Cần Giờ. Với NOVASKY, văn phòng tại TĐ1A-TM671 là điểm kết nối để khách hàng gặp gỡ đội ngũ Sales, tìm hiểu thông tin sản phẩm và quan sát quá trình phát triển của Vinhomes Green Paradise trong thực tế.</p> <p>Liên hệ ngay với chúng tôi để sở hữu cơ hội vàng tại Vinhomes Green Paradise!</p> <p><strong>Thông tin liên hệ:</strong></p> <p>Địa chỉ: TĐ1A-TM671, Vinhomes Green Paradise, Cần Giờ, TP HCM</p> <p>Hotline: 0859571638</p> <p>Website: /</p> Bài viết tiếp"
+  },
+  "/novasky-khang-dinh-dau-an-voi-nhung-ket-qua-kinh-doanh-noi-bat-thang-10-2026/": {
+   "path": "/novasky-khang-dinh-dau-an-voi-nhung-ket-qua-kinh-doanh-noi-bat-thang-10-2026/",
+   "title": "NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026",
+   "lang": "vi",
+   "kind": "article",
+   "image": "/sites/novasky/images/Top-5-PKD-thang-10-d2c861d73a.webp",
+   "description": "Tháng 10/2026 khép lại với nhiều kết quả kinh doanh ấn tượng, đánh dấu bước tiến mới của NOVASKY trên thị trường bất động sản. Liên tiếp được các Chủ đầu tư",
+   "sections": [],
+   "body": "11-2026 <p><em>Tháng 10/2026 khép lại với nhiều kết quả kinh doanh ấn tượng, đánh dấu bước tiến mới của NOVASKY trên thị trường bất động sản. Liên tiếp được các Chủ đầu tư ghi nhận tại những dự án trọng điểm, đồng thời ghi nhận nhiều phòng kinh doanh đạt thành tích nổi bật, NOVASKY tiếp tục khẳng định năng lực triển khai kinh doanh và sức mạnh của đội ngũ trên nhiều thị trường.</em></p> <h2><strong>Liên tiếp ghi dấu ấn tại các dự án trọng điểm</strong></h2> <p>Trong tháng 10/2026, NOVASKY ghi nhận những thứ hạng nổi bật tại các dự án từ các Chủ đầu tư uy tín như Vinhomes, Masterise Homes và MIK Group. Đây là kết quả từ quá trình triển khai kinh doanh quyết liệt, sự phối hợp đồng bộ giữa các bộ phận và nỗ lực của toàn thể đội ngũ kinh doanh.</p> <p>NOVASKY xuất sắc đạt được những thành tích nổi bật:</p> <ul> <li>Top 2 Đại lý dẫn đầu ký HĐMB dự án The Parkland (tính đến ngày 03/11/2026).</li> <li>Top 3 Đại lý xuất sắc Hạng B có doanh số ký HĐMB tốt nhất dự án Vinhomes Golden City.</li> <li>Top 4 Đại lý có số lượng cọc nhiều nhất dự án Vinhomes Green Paradise Cần Giờ</li> <li>Top 5 Đại lý xuất sắc các dự án Masterise Homes miền Bắc</li> </ul> <figure> <a href=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%201000'%3E%3C/svg%3E\"><img alt=\"\" src=\"/sites/novasky/images/the-parkland-dc32a816ea.webp\"/></a> </figure><figure> <a href=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20641'%3E%3C/svg%3E\"><img alt=\"\" src=\"/sites/novasky/images/Duong-Kinh-1-b8142e0fe1.webp\"/></a> </figure><figure> <a href=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20999'%3E%3C/svg%3E\"><img alt=\"\" src=\"/sites/novasky/images/Can-Gio-da1cf68662.webp\"/></a> </figure><figure> <a href=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%201000'%3E%3C/svg%3E\"><img alt=\"\" src=\"/sites/novasky/images/Masterise-Homes-879df6bef0.webp\"/></a> </figure> <p>Thành tích đạt được không chỉ phản ánh kết quả giao dịch ấn tượng, đây cũng là sự ghi nhận dành cho tinh thần đồng hành, phối hợp và quyết tâm chinh phục mục tiêu của toàn thể đội ngũ kinh doanh.</p> <h2><strong>NOVASKY vinh danh top 5 phòng kinh doanh xuất sắc tháng 10/2026</strong></h2> <p>Đằng sau thành tích của một đại lý là kết quả từ từng phòng kinh doanh, từng đội ngũ và mỗi cá nhân trực tiếp tham gia thị trường. Bởi vậy, bên cạnh những ghi nhận từ Chủ đầu tư, NOVASKY cũng dành sự trân trọng và vinh danh các tập thể có kết quả kinh doanh nổi bật.</p> <p>Trong tháng 10/2026, top 5 phòng kinh doanh xuất sắc đã gọi tên:</p> <ul> <li>Top 1: Mr. Nguyễn Văn Bình – PKD NVS10</li> <li>Top 2: Ms. Lô Thu Hằng – PKD NVS5</li> <li>Top 3: Mr. Tô Văn Huy – PKD NVS7</li> <li>Top 4: Mr. Đàm Văn Quỳnh – PKD NVS66</li> <li>Top 5: Mr. Đỗ Xuân Thắng – PKD NVS99</li> </ul> <p><img alt=\"\" src=\"/sites/novasky/images/Top-5-PKD-thang-10-640x800-68daaa9873.webp\"/></p> <p>Mỗi vị trí trong bảng xếp hạng là sự ghi nhận dành cho năng lực điều hành của các Giám đốc kinh doanh, sự gắn kết của đội ngũ và tinh thần bám đuổi mục tiêu đến cùng. Đây cũng là động lực để các phòng kinh doanh tiếp tục phát huy thế mạnh, nâng cao hiệu quả hoạt động và cùng đóng góp vào kết quả chung của NOVASKY.</p> <p>Chặng đường phía trước còn nhiều mục tiêu đang chờ chinh phục. NOVASKY sẽ tiếp tục tập trung nâng cao chất lượng đội ngũ, củng cố năng lực triển khai dự án. Qua đó, không chỉ duy trì hiệu quả kinh doanh mà còn hướng đến những kết quả thực chất, bền vững trên thị trường bất động sản.</p> <a href=\"/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/\"> Bài viết tiếp </a>"
+  },
+  "/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/": {
+   "path": "/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/",
+   "title": "Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm",
+   "lang": "vi",
+   "kind": "article",
+   "image": "/sites/novasky/images/569A_a2-1-3a6f6ac055.webp",
+   "description": "Một tài sản quy mô lớn luôn cần thời gian để hệ sinh thái xung quanh phát huy đầy đủ giá trị. Với người mua, điều cốt lõi là có đủ nguồn lực để đồng hành cùng",
+   "sections": [],
+   "body": "11-2026 <p><strong>Tháng 12/2026, sân bay Long Thành đi vào khai thác thương mại, nút giao cao tốc Bến Lức – Long Thành với đường Rừng Sác dự kiến hoàn thành. Ngày 1/7/2027, các siêu tiện ích giải trí, nghỉ dưỡng và thể thao cũng đồng loạt vận hành, mở ra giai đoạn bứt phá cho Vinhomes Green Paradise.</strong></p> <h2><strong>“Ngồi không cũng có tiền” suốt 3 năm với cam kết tiền thuê 6%/năm</strong></h2> <p>Một tài sản quy mô lớn luôn cần thời gian để hệ sinh thái xung quanh phát huy đầy đủ giá trị. Với người mua, điều cốt lõi là có đủ nguồn lực để đồng hành cùng tiến trình ấy một cách thoải mái. Chính sách cam kết tiền thuê 6%/năm trong 3 năm tại Vịnh Tiên (Vinhomes Green Paradise, Cần Giờ) giải quyết trúng nhu cầu này.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/3F28_a1-1-134ee49b6a.webp\"/><figcaption>Chính sách cam kết tiền thuê giúp khách hàng giảm áp lực tài chính và nắm bắt được ngay thời điểm vàng đón đầu các mốc tiện ích, hạ tầng vận hành.</figcaption></figure> <p>Thay vì lo lắng bài toán tự kinh doanh hay tìm khách thuê trong giai đoạn đầu, chủ tài sản có trong tay một khoản thu chắc chắn hàng tháng, tương đương lãi suất tiết kiệm tại nhiều ngân hàng hiện nay. Khoản thu nhập cố định này giúp chủ nhân cân đối chi phí sở hữu, hỗ trợ dòng vốn vay và bổ sung vào quỹ tích lũy cá nhân.</p> <p>Trong 3 năm cam kết, diện mạo đô thị tiếp tục đổi thay rõ nét. Tiện ích mở cửa đón khách, cư dân dọn về an cư và dòng khách tạo lập thói quen chi tiêu ổn định, dịch vụ kinh doanh dần vào guồng. Khoảng thời gian không phải tự vận hành mà vẫn có dòng tiền này giúp người sở hữu thảnh thơi quan sát chuyển động của thị trường, nắm bắt đúng thị hiếu để chuẩn bị phương án tự doanh hoặc đón các thương hiệu bán lẻ lớn thuê lại lâu dài.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/569A_a2-1-3a6f6ac055.webp\"/><figcaption>“Quận Nhất mới” Vịnh Tiên hội tụ cả dòng du khách và cộng đồng cư dân thường trú.</figcaption></figure> <h2><strong>Cú hích hạ tầng kép cuối năm 2026 giúp Vịnh Tiên đón triệu lượt khách</strong></h2> <p>Điểm tựa dòng tiền càng phát huy hiệu quả khi đặt cạnh tiến độ về đích của các trục giao thông quốc gia ngay trong năm 2026. Trọng tâm là nút giao giữa cao tốc Bến Lức – Long Thành và đường Rừng Sác, dự kiến hoàn thành vào tháng 12/2026. Nút giao này sẽ đưa Cần Giờ hòa vào hành lang kết nối trực tiếp Đông và Tây Nam Bộ. Cả hành trình và thời gian di chuyển từ các tỉnh ĐBSCL về Vịnh Tiên đều rút ngắn sẽ đưa “Quận Nhất” bên biển trở thành lựa chọn hàng đầu cho những chuyến tham quan, nghỉ dưỡng dịp cuối tuần của hàng chục triệu du khách miền Tây.</p> <p>Đặc biệt, việc cảng hàng không quốc tế Long Thành đi vào khai thác thương mại từ cuối tháng 12/2026 sẽ tạo nên bước ngoặt lịch sử cho đô thị biển. Thông qua tuyến cao tốc Bến Lức – Long Thành và nút giao đường Rừng Sác, hành trình từ sân bay có công suất thiết kế 100 triệu lượt khách mỗi năm về thẳng Vịnh Tiên chỉ mất khoảng 40 phút. Khoảng cách này biến Vịnh Tiên thành điểm chạm ven biển gần nhất đối với các đoàn khách quốc tế, chuyên gia nước ngoài và giới doanh nhân chi tiêu cao ngay khi vừa hạ cánh xuống Việt Nam.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/7785_a3-1-4ff5459b4b.webp\"/><figcaption>Sân bay Long Thành, nút giao cao tốc Bến Lức – Long Thành với đường Rừng Sác sẽ đưa hàng triệu lượt khách đổ về Vịnh Tiên. (Ảnh: ACV)</figcaption></figure> <h2><strong>Cột mốc 1/7/2027 kích hoạt hệ sinh thái giải trí, nghỉ dưỡng khổng lồ</strong></h2> <p>Nếu hạ tầng giao thông về đích năm 2026 giải quyết việc đưa hàng triệu khách đến thì cột mốc ngày 1/7/2027 là câu trả lời trọn vẹn cho việc giữ chân dòng người ở lại chi tiêu. Đúng ngày này, Vinpearl đồng loạt khai trương quần thể VinWonders Cần Giờ quy mô 122 ha, khách sạn Vinpearl Dream Palace và bộ đôi sân golf 36 hố đẳng cấp quốc tế. Sự hội tụ của các dịch vụ lưu trú, giải trí và thể thao tạo động lực để mỗi chuyến tham quan ngắn ngủi chuyển hóa thành kỳ nghỉ dài ngày.</p> <p>Quần thể VinWonders 122 ha gồm ba công viên Lễ hội Toàn cầu, Safari và Thế giới Nước đóng vai trò như thỏi nam châm thu hút mọi lứa tuổi. Một ngày vui chơi thỏa thích tại công viên sẽ dẫn lối du khách đến các dãy nhà phố thương mại để dùng bữa tối và mua sắm.</p> <p>Khách sạn Vinpearl Dream Palace giữ chân các gia đình nghỉ dưỡng qua đêm, làm nảy sinh thêm các nhu cầu chi tiêu cho bữa sáng, cà phê và dịch vụ chăm sóc sức khỏe.</p> <p>Trong khi đó, bộ đôi sân golf Sunrise và Sunset lại thu hút tầng lớp thượng lưu kết hợp chơi thể thao, bàn công việc và chi tiêu tại các lounge ven biển.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/7D2E_a4-8f95d05daf.webp\"/><figcaption>VinWonders Cần Giờ tạo sức hút cho những hành trình vui chơi, nghỉ dưỡng bất tận.</figcaption></figure> <p>Chuỗi trải nghiệm sẽ không ngừng mở rộng khi tổ hợp Trung tâm Hội nghị và Nhà hát Sóng Xanh 7 ha chính thức đón khách từ tháng 11/2027, bổ sung tệp khách công vụ, hội nghị, hội thảo và khán giả nghệ thuật. Dòng khách đông đảo, đa dạng thành phần kết hợp cùng sức mua ổn định của cộng đồng cư dân tinh hoa tạo ra một cỗ máy thương mại vận hành suốt 365 ngày/năm. Đây chính là nền tảng để sau 3 năm nhận cam kết hỗ trợ, tài sản tại Vịnh Tiên có thể tự tạo ra dòng tiền khai thác kinh doanh dồi dào.</p> <p>Nắm giữ bất động sản Vịnh Tiên ngay lúc này trao cho nhà đầu tư lợi thế kép hiếm có. Người mua vừa làm chủ một tài sản ven biển khan hiếm trước khi mặt bằng giá mới được thiết lập theo sóng hạ tầng, vừa sở hữu điểm tựa tài chính an toàn để thảnh thơi đồng hành cùng nhịp bứt phá của “Quận Nhất mới” bên biển.</p>"
+  },
+  "/su-kien/": {
+   "path": "/su-kien/",
+   "title": "Sự kiện",
+   "lang": "vi",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Sự kiện",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "TIN NỔI BẬT",
+     "subtitle": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+     "cards": [
+      {
+       "title": "NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển",
+       "href": "/novasky-chinh-thuc-khai-truong-van-phong-tai-vinhomes-green-paradise-don-nhip-phat-trien-cua-dai-do-thi-bien/",
+       "image": "/sites/novasky/images/3aa-1792242890-081f0d2fdb.webp",
+       "text": "19 Tháng 10, 2026 NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/anh-3-6ef737d296.webp",
+      "/sites/novasky/images/a1-2424a52bcf.webp",
+      "/sites/novasky/images/3aa-1792242890-081f0d2fdb.webp"
+     ],
+     "links": [
+      {
+       "label": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+       "href": "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/"
+      },
+      {
+       "label": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+       "href": "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/"
+      },
+      {
+       "label": "NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển",
+       "href": "/novasky-chinh-thuc-khai-truong-van-phong-tai-vinhomes-green-paradise-don-nhip-phat-trien-cua-dai-do-thi-bien/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tin-tuc-noi-bo/": {
+   "path": "/tin-tuc-noi-bo/",
+   "title": "Tin tức nội bộ",
+   "lang": "vi",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Tin tức nội bộ",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "TIN NỔI BẬT",
+     "subtitle": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+     "cards": [
+      {
+       "title": "NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026",
+       "href": "/novasky-khang-dinh-dau-an-voi-nhung-ket-qua-kinh-doanh-noi-bat-thang-10-2026/",
+       "image": "/sites/novasky/images/Top-5-PKD-thang-10-d2c861d73a.webp",
+       "text": "5 Tháng 11, 2026 NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/anh-3-6ef737d296.webp",
+      "/sites/novasky/images/a1-2424a52bcf.webp",
+      "/sites/novasky/images/Top-5-PKD-thang-10-d2c861d73a.webp"
+     ],
+     "links": [
+      {
+       "label": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+       "href": "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/"
+      },
+      {
+       "label": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+       "href": "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/"
+      },
+      {
+       "label": "NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026",
+       "href": "/novasky-khang-dinh-dau-an-voi-nhung-ket-qua-kinh-doanh-noi-bat-thang-10-2026/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tin-tuc-thi-truong/": {
+   "path": "/tin-tuc-thi-truong/",
+   "title": "Tin tức thị trường",
+   "lang": "vi",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Tin tức thị trường",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "TIN NỔI BẬT",
+     "subtitle": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+     "cards": [
+      {
+       "title": "Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm",
+       "href": "/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/",
+       "image": "/sites/novasky/images/569A_a2-1-3a6f6ac055.webp",
+       "text": "6 Tháng 11, 2026 Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/a1-2424a52bcf.webp",
+      "/sites/novasky/images/anh-3-6ef737d296.webp",
+      "/sites/novasky/images/569A_a2-1-3a6f6ac055.webp"
+     ],
+     "links": [
+      {
+       "label": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+       "href": "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/"
+      },
+      {
+       "label": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+       "href": "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/"
+      },
+      {
+       "label": "Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm",
+       "href": "/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tin-tuc/": {
+   "path": "/tin-tuc/",
+   "title": "Tin tức",
+   "lang": "vi",
+   "kind": "news-list",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Tin tức",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "TIN NỔI BẬT",
+     "subtitle": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+     "cards": [
+      {
+       "title": "NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026",
+       "href": "/novasky-khang-dinh-dau-an-voi-nhung-ket-qua-kinh-doanh-noi-bat-thang-10-2026/",
+       "image": "/sites/novasky/images/Top-5-PKD-thang-10-d2c861d73a.webp",
+       "text": "5 Tháng 11, 2026 NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026"
+      },
+      {
+       "title": "Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm",
+       "href": "/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/",
+       "image": "/sites/novasky/images/569A_a2-1-3a6f6ac055.webp",
+       "text": "6 Tháng 11, 2026 Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm"
+      },
+      {
+       "title": "NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển",
+       "href": "/novasky-chinh-thuc-khai-truong-van-phong-tai-vinhomes-green-paradise-don-nhip-phat-trien-cua-dai-do-thi-bien/",
+       "image": "/sites/novasky/images/3aa-1792242890-081f0d2fdb.webp",
+       "text": "19 Tháng 10, 2026 NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển"
+      }
+     ],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/anh-3-6ef737d296.webp",
+      "/sites/novasky/images/a1-2424a52bcf.webp",
+      "/sites/novasky/images/Top-5-PKD-thang-10-d2c861d73a.webp",
+      "/sites/novasky/images/569A_a2-1-3a6f6ac055.webp",
+      "/sites/novasky/images/3aa-1792242890-081f0d2fdb.webp"
+     ],
+     "links": [
+      {
+       "label": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+       "href": "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/"
+      },
+      {
+       "label": "Mẫu số chung của Phú Mỹ Hưng, Thủ Thiêm và Thủy Nguyên: Các cực tăng trưởng mới đều tạo ra tài sản dẫn đầu",
+       "href": "/mau-so-chung-cua-phu-my-hung-thu-thiem-va-thuy-nguyen-cac-cuc-tang-truong-moi-deu-tao-ra-tai-san-dan-dau/"
+      },
+      {
+       "label": "NOVASKY khằng định dấu ấn với những kết quả kinh doanh nổi bật tháng 10/2026",
+       "href": "/novasky-khang-dinh-dau-an-voi-nhung-ket-qua-kinh-doanh-noi-bat-thang-10-2026/"
+      },
+      {
+       "label": "Sở hữu nhà Vịnh Tiên trước loạt “cột mốc vàng”, thảnh thơi nhận dòng tiền thuê 6%/năm suốt 3 năm",
+       "href": "/so-huu-nha-vinh-tien-truoc-loat-cot-moc-vang-thanh-thoi-nhan-dong-tien-thue-6-nam-suot-3-nam/"
+      },
+      {
+       "label": "NOVASKY chính thức khai trương văn phòng tại Vinhomes Green Paradise, đón nhịp phát triển của đại đô thị biển",
+       "href": "/novasky-chinh-thuc-khai-truong-van-phong-tai-vinhomes-green-paradise-don-nhip-phat-trien-cua-dai-do-thi-bien/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/": {
+   "path": "/trung-tam-moi-cua-tp-hcm-khong-chi-la-mot-vi-tri-dia-ly/",
+   "title": "Trung tâm mới của TP.HCM không chỉ là một vị trí địa lý",
+   "lang": "vi",
+   "kind": "article",
+   "image": "/sites/novasky/images/anh-3-6ef737d296.webp",
+   "description": "Từ thế kỷ trước, Quận Nhất trở thành trái tim của TP.HCM nhờ hội tụ “quyền lực” hành chính, thương mại, văn hóa và những công trình biểu tượng. Hôm nay, khi",
+   "sections": [],
+   "body": "07-2026 <p><strong>Từ thế kỷ trước, Quận Nhất trở thành trái tim của TP.HCM nhờ hội tụ “quyền lực” hành chính, thương mại, văn hóa và những công trình biểu tượng. Hôm nay, khi TP.HCM mở rộng không gian phát triển về phía biển với hàng loạt siêu hạ tầng và một cực tăng trưởng mới tại Cần Giờ, một “Quận Nhất” mới đang hình thành trong hình hài của Vịnh Tiên (Vinhomes Green Paradise) – điểm hội tụ của dòng người, dòng vốn và những biểu tượng mới của đô thị thế kỷ 21.</strong></p> <p>Suốt hơn một thế kỷ, Quận Nhất (cũ) là nơi quy tụ những đại lộ đẹp nhất, những khách sạn lâu đời, nhà hát, trung tâm thương mại, các trụ sở tài chính và những sự kiện quan trọng nhất của TP.HCM. Dễ hiểu khi Quận Nhất cũng là nơi xác lập giá trị bất động sản cao nhất và trở thành “tọa độ vàng” mà nhiều thế hệ nhà đầu tư hướng tới.</p> <p>Tuy nhiên, cũng giống nhiều đô thị lớn trên thế giới, theo thời gian, các trung tâm truyền thống dần đạt đến ngưỡng phát triển. Trong khi đó, xu hướng mở rộng đô thị về phía biển đang tạo ra một không gian hoàn toàn mới cho TP.HCM.</p> <p>Động lực của sự dịch chuyển đến từ mạng lưới hạ tầng chiến lược đang từng bước hoàn thiện. Trong đó, ngày 22/7, cầu Phước Khánh thuộc cao tốc Bến Lức – Long Thành chính thức hợp long, mở ra tuyến kết nối xuyên vùng giữa Tây Nam Bộ, Đông Nam Bộ và sân bay quốc tế Long Thành.</p> <p>Trước đó, nút giao đường Rừng Sác với cao tốc Bến Lức – Long Thành và tuyến đường vượt biển Cần Giờ – Vũng Tàu đã được khởi công, dự kiến hoàn thành lần lượt vào cuối năm 2026 và năm 2029. Trong tương lai, cầu Cần Giờ thay thế phà Bình Khánh cùng tuyến đường sắt tốc độ cao Bến Thành – Cần Giờ sẽ tiếp tục rút ngắn khoảng cách giữa trung tâm hiện hữu với đô thị biển.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/anh-3-6ef737d296.webp\"/><figcaption>Đường vượt biển Cần Giờ – Vũng Tàu dự kiến hoàn thành năm 2029, rút ngắn thời gian di chuyển giữa hai trung tâm du lịch biển chỉ còn khoảng 10 phút</figcaption></figure> <p>Đặc biệt, đề xuất nghiên cứu hình thành đặc khu kinh tế biển trên không gian phát triển Cần Giờ – Bà Rịa – Vũng Tàu được kỳ vọng sẽ tạo ra một siêu cực tăng trưởng mới, đưa Cần Giờ trở thành cửa ngõ kinh tế biển của TP.HCM và toàn vùng kinh tế trọng điểm phía Nam.</p> <p>Đón đầu kỷ nguyên vươn ra đại dương của TP.HCM, Vinhomes Green Paradise được quy hoạch như một điểm đến vui chơi, giải trí, mua sắm, trải nghiệm hàng đầu thế giới, tích hợp hệ sinh thái nghỉ dưỡng, giải trí, thương mại, văn hóa và sự kiện quy mô quốc tế.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a2-e921ed1202.webp\"/><figcaption>Vịnh Tiên được quy hoạch để trở thành điểm đến nghỉ dưỡng, vui chơi giải trí hàng đầu châu Á</figcaption></figure> <p>Ở trung tâm của siêu đô thị biển, Vịnh Tiên sở hữu diện tích hơn 1.067 ha, kiến trúc theo phong cách châu Âu sang trọng. Các đại lộ như Thời Đại rộng 120 m, Tương Lai 50 m, Vịnh Tiên 41 tạo nên nhịp sống thương mại, mua sắm và lễ hội sôi động 24/7.</p> <p>Bao quanh là các tiện ích biểu tượng với mật độ dày đặc, gồm VinWonders quy mô 122 ha, bộ đôi sân golf 36 hố rộng 155 ha, Trung tâm Hội nghị – Nhà hát Sóng Xanh 7 ha, thiên đường mua sắm Outlet 20 ha, Vincom Mega Mall, casino cùng tổ hợp khách sạn 5 – 6 sao mang thương hiệu quốc tế tầm cỡ….</p> <p>Các tiện ích kết hợp thành hệ sinh thái đồng bộ tạo nên khả năng vận hành liên tục quanh năm, mang đến nguồn khách khổng lồ, dự kiến lên tới 60 triệu lượt/năm, tạo nền tảng phát triển cho mọi mô hình kinh doanh, dịch vụ.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a3-7dd50035c6.webp\"/><figcaption>Vịnh Tiên dự kiến hoàn thành xây dựng những căn thấp tầng đầu tiên trong tháng 8/2026 (Ảnh tiến độ tháng 7/2026)</figcaption></figure> <h2><strong>Vịnh Tiên – Nơi tái hiện những đỉnh tháp tăng trưởng của bất động sản Quận Nhất cũ</strong></h2> <p>Dù là Quận Nhất cũ hay những trung tâm đô thị thành công trên thế giới, tất cả đều trải qua một quy luật giống nhau. Ban đầu, đây là nơi thu hút du khách, sau đó trở thành nơi người dân muốn sinh sống và cuối cùng là tài sản được săn đón bởi giới đầu tư.</p> <p>Vịnh Tiên cũng được quy hoạch theo logic ấy. Không gian sống được hoàn thiện bằng hệ thống 4 trường Vinschool, Trung tâm phát triển thế hệ trẻ Young Paradise Hub rộng 2,8 ha, bộ 5 công viên chủ đề gồm Nắng Tiên, Vườn Địa Đàng, Tiên Cảnh, Sức Khỏe và Dưỡng Lành cùng cầu Thần Tiên dài 500 m kết nối toàn khu.</p> <p>Toàn bộ hệ sinh thái này lại nằm kề bên khu dự trữ sinh quyển rừng ngập mặn Cần Giờ 75.000 ha và hướng ra biển Thái Bình Dương, mang đến mô hình đô thị hiếm có: vừa sôi động như một trung tâm quốc tế, vừa sở hữu môi trường sinh thái giàu oxy nguyên sinh mà những khu lõi đô thị truyền thống không thể có được.</p> <p>Đó là lý do Vịnh Tiên không chỉ ghi điểm với cư dân TP.HCM mà còn được lòng cộng đồng chuyên gia quốc tế, Việt kiều và tầng lớp cư dân toàn cầu đang tìm kiếm một second home kết hợp nghỉ dưỡng, làm việc và đầu tư dài hạn. Đây là nơi sống đủ thuận tiện để trở về thường xuyên, đủ phong phú để mỗi lần trở về là một kỳ nghỉ và đủ giá trị để đồng hành lâu dài cùng gia đình.</p> <figure><img alt=\"\" src=\"/sites/novasky/images/a4-d9d06cc74e.webp\"/><figcaption>Nắng Tiên – 1 trong 5 công viên chủ đề mang đến trải nghiệm vui chơi giải trí, nghỉ dưỡng cho cư dân Vịnh Tiên</figcaption></figure> <p>Ở góc độ thị trường, lịch sử bất động sản cho thấy những tài sản dẫn đầu và gia tăng giá trị mạnh nhất thường xuất hiện tại các trung tâm mới trước khi toàn bộ hệ sinh thái hoàn thiện. Khi hạ tầng đồng bộ, dòng khách hình thành và các công trình biểu tượng đi vào vận hành, mức giá thường đã phản ánh phần lớn tiềm năng tăng trưởng. Đó cũng chính là tiềm năng của Vịnh Tiên hôm nay.</p> <p>Khi TP.HCM bước vào kỷ nguyên hướng biển, một chương phát triển mới đang được mở ra. Và cũng như quy luật của mọi đô thị lớn trên thế giới, mỗi chu kỳ phát triển chỉ tạo ra một trung tâm thực sự. Nếu Quận Nhất cũ là biểu tượng của thế kỷ trước, định hình diện mạo của TP.HCM thế kỷ 20 thì Vịnh Tiên đang được kỳ vọng trở thành “Quận Nhất” của thế kỷ XXI, nơi chứng kiến giá trị bất động sản tăng trưởng mạnh mẽ như những gì đã diễn ra tại Quận Nhất cũ.</p> <p><strong>Theo báo Tiền Phong</strong></p> Bài viết tiếp"
+  },
+  "/tuyen-dung/": {
+   "path": "/tuyen-dung/",
+   "title": "Tuyển dụng",
+   "lang": "vi",
+   "kind": "careers",
+   "image": "",
+   "description": "",
+   "sections": [
+    {
+     "title": "Tuyển dụng",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/tuyen-dung-3f109517aa.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Văn hóa làm việc",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Sự phát triển mạnh về nguồn lực con người và sự đầu tư lớn cho cơ sở vật chất của Ban Lãnh Đạo, NOVASKY  đã dần từng bước khẳng định thương hiệu và uy tín của mình trên thị trường Bất động sản.",
+      "Chính sách nhân sự được xây dựng với mục đích đưa nguồn nhân lực trở thành một ưu thế cạnh tranh của Công ty, được thể hiện đồng bộ từ chính sách tuyển dụng, đào tạo – phát triển, lương – thưởng – phúc lợi, các chế độ đãi ngộ, môi trường làm việc và phát triển văn hóa doanh nghiệp để giữ người giỏi, thu hút nhân tài, tạo điều kiện cho tất cả cán bộ nhân viên được làm việc tốt nhất, được phát triển nghề nghiệp và gắn bó lâu dài với Công ty."
+     ],
+     "images": [
+      "/sites/novasky/images/Tuyen-dung-team-2a-81742f2229.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Môi trường làm việc",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Chúng tôi luôn cố gắng nuôi dưỡng một môi trường nơi nhân viên có thể phát triển và thành công. Đây cũng là lợi thế cạnh tranh của chúng tôi trên thị trường lao động. Những chương trình đào tạo của NOVASKY nhằm hướng đến việc cung cấp các công cụ nhận thức và tạo cho nhân viên đạt được sự phát triển hoàn thiện nhất.",
+      "Với chúng tôi, phương pháp đào tạo cũng quan trọng như kết quả đào tạo. Chúng tôi vươn tới vị trí là công ty hàng đầu bởi sự tôn trọng quyền của mỗi cá nhân, tập thể chúng tôi cùng làm việc, và bằng những cam kết về tuân thủ luật pháp và tài chính."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Cơ hội thăng tiến",
+     "subtitle": "",
+     "cards": [],
+     "text": [
+      "Chúng tôi tin rằng đầu tư cho đào tạo là đầu tư cho sự thành công trong tương lai của công ty và cho cả chính các bạn. Và chắc chắn rằng, năng lực của các bạn sẽ được nâng lên từng trong môi trường làm việc tại NOVASKY, đó là học hỏi những đồng nghiệp xuất sắc, đó là được đào tạo bởi chuyên gia của công ty bằng các khóa học bài bản.",
+      "Hoạt động đào tạo được tổ chức thường xuyên nhằm xây dựng và phát triển nguồn nhân lực đủ về số lượng với chất lượng chuyên môn cao đáp ứng yêu cầu công việc. Đồng thời, tạo cơ hội cho CBNV phấn đấu, thăng tiến thông qua việc tự học tập và rèn luyện."
+     ],
+     "images": [],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Hoạt động nội bộ",
+     "subtitle": "Giải Pickle Ball NOVASKY 2025",
+     "cards": [],
+     "text": [
+      "Với mục tiêu xây dựng văn hóa chia sẻ, đoàn kết, các hoạt động nội bộ là không thể thiếu nhằm xây dựng một tập thể chung một mục tiêu, chung một triết lý. Team building Du lịch hàng năm Chương trình khen thưởng và vinh danh Tháng/Quý Chương trình tổng kết Year End Party hàng năm Các hoạt động đào tạo kỹ năng"
+     ],
+     "images": [
+      "/sites/novasky/images/teambuilding-1-1-scaled-61ece90da9.webp",
+      "/sites/novasky/images/1753882895892_5281979401822664666_g2849545738444791580_4c0-4c8002cb96.webp",
+      "/sites/novasky/images/teambuilding-5-08a0050915.webp",
+      "/sites/novasky/images/KOI00356-065ac1267c.webp",
+      "/sites/novasky/images/1787127152595_6636141344021854095_g8682738178843342056_22e-79dc0b1949.webp"
+     ],
+     "links": [],
+     "body": ""
+    },
+    {
+     "title": "Thông tin tuyển dụng",
+     "subtitle": "",
+     "cards": [],
+     "text": [],
+     "images": [],
+     "links": [],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tuyen-dung/quan-ly-du-an-3-en/": {
+   "path": "/tuyen-dung/quan-ly-du-an-3-en/",
+   "title": "CHUYÊN VIÊN KINH DOANH",
+   "lang": "vi",
+   "kind": "job",
+   "image": "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-800x800-99b81d8272.webp",
+   "description": "Mô tả công việc Tìm kiếm, tiếp cận khách hàng tiềm năng, và giới thiệu cho khách hàng về các sản phẩm mà công ty đang phân phối. Tư vấn giải đáp các thông tin",
+   "sections": [
+    {
+     "title": "CHUYÊN VIÊN KINH DOANH",
+     "subtitle": "Mô tả công việc",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-3023d64e9c.webp",
+      "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-3b97ca9923.webp",
+      "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-4d81dd10f1.webp",
+      "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-d5a508cd5d.webp",
+      "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-15d926b4aa.webp",
+      "/sites/novasky/images/Frame-2144773429-1-4356665b28.webp"
+     ],
+     "links": [
+      {
+       "label": "QUAY LẠI",
+       "href": "/tuyen-dung/"
+      },
+      {
+       "label": "CHUYÊN VIÊN KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3-en/"
+      },
+      {
+       "label": "CHUYÊN VIÊN TUYỂN DỤNG",
+       "href": "/tuyen-dung/quan-ly-du-an-5-en/"
+      },
+      {
+       "label": "GIÁM ĐỐC KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3/"
+      },
+      {
+       "label": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+       "href": "/tuyen-dung/quan-ly-du-an-4/"
+      },
+      {
+       "label": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+       "href": "/tuyen-dung/quan-ly-du-an-5/"
+      },
+      {
+       "label": "PHÁT TRIỂN ĐỐI TÁC",
+       "href": "/tuyen-dung/quan-ly-du-an/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tuyen-dung/quan-ly-du-an-3/": {
+   "path": "/tuyen-dung/quan-ly-du-an-3/",
+   "title": "GIÁM ĐỐC KINH DOANH",
+   "lang": "vi",
+   "kind": "job",
+   "image": "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-800x800-25c59e7d2e.webp",
+   "description": "Quản lý, điều hành hoạt động kinh doanh của khối theo định hướng và chỉ đạo của Công ty, đảm bảo hoàn thành các kế hoạch chỉ tiêu trong ngắn hạn và dài hạn.",
+   "sections": [
+    {
+     "title": "GIÁM ĐỐC KINH DOANH",
+     "subtitle": "Mô tả công việc",
+     "cards": [],
+     "text": [
+      "Quản lý, điều hành hoạt động kinh doanh của khối theo định hướng và chỉ đạo của Công ty, đảm bảo hoàn thành các kế hoạch chỉ tiêu trong ngắn hạn và dài hạn.",
+      "1. Quản lý chung",
+      "2. Điều hành các hoạt động kinh doanh của phòng"
+     ],
+     "images": [
+      "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-d5a508cd5d.webp",
+      "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-15d926b4aa.webp",
+      "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-3023d64e9c.webp",
+      "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-3b97ca9923.webp",
+      "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-4d81dd10f1.webp",
+      "/sites/novasky/images/Frame-2144773429-1-4356665b28.webp"
+     ],
+     "links": [
+      {
+       "label": "QUAY LẠI",
+       "href": "/tuyen-dung/"
+      },
+      {
+       "label": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+       "href": "/tuyen-dung/quan-ly-du-an-4/"
+      },
+      {
+       "label": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+       "href": "/tuyen-dung/quan-ly-du-an-5/"
+      },
+      {
+       "label": "CHUYÊN VIÊN KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3-en/"
+      },
+      {
+       "label": "CHUYÊN VIÊN TUYỂN DỤNG",
+       "href": "/tuyen-dung/quan-ly-du-an-5-en/"
+      },
+      {
+       "label": "GIÁM ĐỐC KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3/"
+      },
+      {
+       "label": "PHÁT TRIỂN ĐỐI TÁC",
+       "href": "/tuyen-dung/quan-ly-du-an/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tuyen-dung/quan-ly-du-an-4/": {
+   "path": "/tuyen-dung/quan-ly-du-an-4/",
+   "title": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+   "lang": "vi",
+   "kind": "job",
+   "image": "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-800x800-5ed8775ef4.webp",
+   "description": "Mô tả công việc Check căn, lock căn Lập bảng hàng dự án và gửi bảng hàng dự án cho các sales Kiểm soát hồ sơ, chứng từ, tổng hợp và làm báo cáo Theo dõi hợp",
+   "sections": [
+    {
+     "title": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+     "subtitle": "Mô tả công việc",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-3b97ca9923.webp",
+      "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-4d81dd10f1.webp",
+      "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-d5a508cd5d.webp",
+      "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-15d926b4aa.webp",
+      "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-3023d64e9c.webp",
+      "/sites/novasky/images/Frame-2144773429-1-4356665b28.webp"
+     ],
+     "links": [
+      {
+       "label": "QUAY LẠI",
+       "href": "/tuyen-dung/"
+      },
+      {
+       "label": "CHUYÊN VIÊN TUYỂN DỤNG",
+       "href": "/tuyen-dung/quan-ly-du-an-5-en/"
+      },
+      {
+       "label": "GIÁM ĐỐC KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3/"
+      },
+      {
+       "label": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+       "href": "/tuyen-dung/quan-ly-du-an-4/"
+      },
+      {
+       "label": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+       "href": "/tuyen-dung/quan-ly-du-an-5/"
+      },
+      {
+       "label": "CHUYÊN VIÊN KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3-en/"
+      },
+      {
+       "label": "PHÁT TRIỂN ĐỐI TÁC",
+       "href": "/tuyen-dung/quan-ly-du-an/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tuyen-dung/quan-ly-du-an-5-en/": {
+   "path": "/tuyen-dung/quan-ly-du-an-5-en/",
+   "title": "CHUYÊN VIÊN TUYỂN DỤNG",
+   "lang": "vi",
+   "kind": "job",
+   "image": "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-800x800-7ccda6b123.webp",
+   "description": "- Công việc Tuyển dụng (90%)",
+   "sections": [
+    {
+     "title": "CHUYÊN VIÊN TUYỂN DỤNG",
+     "subtitle": "Mô tả công việc",
+     "cards": [],
+     "text": [
+      "– Công việc Tuyển dụng (90%)",
+      "– Công việc hành chính (10%)"
+     ],
+     "images": [
+      "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-4d81dd10f1.webp",
+      "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-d5a508cd5d.webp",
+      "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-15d926b4aa.webp",
+      "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-3023d64e9c.webp",
+      "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-3b97ca9923.webp",
+      "/sites/novasky/images/Frame-2144773429-1-4356665b28.webp"
+     ],
+     "links": [
+      {
+       "label": "QUAY LẠI",
+       "href": "/tuyen-dung/"
+      },
+      {
+       "label": "GIÁM ĐỐC KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3/"
+      },
+      {
+       "label": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+       "href": "/tuyen-dung/quan-ly-du-an-4/"
+      },
+      {
+       "label": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+       "href": "/tuyen-dung/quan-ly-du-an-5/"
+      },
+      {
+       "label": "CHUYÊN VIÊN KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3-en/"
+      },
+      {
+       "label": "CHUYÊN VIÊN TUYỂN DỤNG",
+       "href": "/tuyen-dung/quan-ly-du-an-5-en/"
+      },
+      {
+       "label": "PHÁT TRIỂN ĐỐI TÁC",
+       "href": "/tuyen-dung/quan-ly-du-an/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tuyen-dung/quan-ly-du-an-5/": {
+   "path": "/tuyen-dung/quan-ly-du-an-5/",
+   "title": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+   "lang": "vi",
+   "kind": "job",
+   "image": "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-800x800-12231fa221.webp",
+   "description": "1. Triển khai Marketing dự án",
+   "sections": [
+    {
+     "title": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+     "subtitle": "Mô tả công việc",
+     "cards": [],
+     "text": [
+      "1. Triển khai Marketing dự án",
+      "2. Quản lý tài liệu bán hàng & ấn phẩm dự án",
+      "3. Truyền thông dự án & thương hiệu NOVASKY",
+      "4. Tổ chức sự kiện – hoạt động nội bộ dự án",
+      "5. Đào tạo & truyền thông nội bộ dự án",
+      "6. Quản lý chi phí & làm việc với CĐT"
+     ],
+     "images": [
+      "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-4d81dd10f1.webp",
+      "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-d5a508cd5d.webp",
+      "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-15d926b4aa.webp",
+      "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-3023d64e9c.webp",
+      "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-3b97ca9923.webp",
+      "/sites/novasky/images/Frame-2144773429-1-4356665b28.webp"
+     ],
+     "links": [
+      {
+       "label": "QUAY LẠI",
+       "href": "/tuyen-dung/"
+      },
+      {
+       "label": "GIÁM ĐỐC KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3/"
+      },
+      {
+       "label": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+       "href": "/tuyen-dung/quan-ly-du-an-4/"
+      },
+      {
+       "label": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+       "href": "/tuyen-dung/quan-ly-du-an-5/"
+      },
+      {
+       "label": "CHUYÊN VIÊN KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3-en/"
+      },
+      {
+       "label": "CHUYÊN VIÊN TUYỂN DỤNG",
+       "href": "/tuyen-dung/quan-ly-du-an-5-en/"
+      },
+      {
+       "label": "PHÁT TRIỂN ĐỐI TÁC",
+       "href": "/tuyen-dung/quan-ly-du-an/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  },
+  "/tuyen-dung/quan-ly-du-an/": {
+   "path": "/tuyen-dung/quan-ly-du-an/",
+   "title": "PHÁT TRIỂN ĐỐI TÁC",
+   "lang": "vi",
+   "kind": "job",
+   "image": "",
+   "description": "Mô tả công việc Chủ động lập kế hoạch, mở rộng quan hệ, tìm kiếm các Đại lý để phân phối các sản phẩm bất động sản của Công ty. Làm thủ tục ký hợp đồng phân",
+   "sections": [
+    {
+     "title": "PHÁT TRIỂN ĐỐI TÁC",
+     "subtitle": "Mô tả công việc",
+     "cards": [],
+     "text": [],
+     "images": [
+      "/sites/novasky/images/z7867843243956_3712135c414fdab34615ee17844756c0-15d926b4aa.webp",
+      "/sites/novasky/images/z7867843260528_6a7366e016fd9244013bceb861950023-3023d64e9c.webp",
+      "/sites/novasky/images/z7867843220945_2339112f10688d77990795861b4170b2-3b97ca9923.webp",
+      "/sites/novasky/images/z7867843229277_fc8b003c73d2d1267eb99f7c92b5c184-4d81dd10f1.webp",
+      "/sites/novasky/images/z7867843237383_8ee452dabcbb0bdbcff4fd422cf14ca8-d5a508cd5d.webp",
+      "/sites/novasky/images/Frame-2144773429-1-4356665b28.webp"
+     ],
+     "links": [
+      {
+       "label": "QUAY LẠI",
+       "href": "/tuyen-dung/"
+      },
+      {
+       "label": "CHUYÊN VIÊN MARKETING DỰ ÁN",
+       "href": "/tuyen-dung/quan-ly-du-an-5/"
+      },
+      {
+       "label": "CHUYÊN VIÊN KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3-en/"
+      },
+      {
+       "label": "CHUYÊN VIÊN TUYỂN DỤNG",
+       "href": "/tuyen-dung/quan-ly-du-an-5-en/"
+      },
+      {
+       "label": "GIÁM ĐỐC KINH DOANH",
+       "href": "/tuyen-dung/quan-ly-du-an-3/"
+      },
+      {
+       "label": "CHUYÊN VIÊN ADMIN – Chi nhánh Hải Phòng",
+       "href": "/tuyen-dung/quan-ly-du-an-4/"
+      },
+      {
+       "label": "PHÁT TRIỂN ĐỐI TÁC",
+       "href": "/tuyen-dung/quan-ly-du-an/"
+      }
+     ],
+     "body": ""
+    }
+   ],
+   "body": ""
+  }
+ }
+}
